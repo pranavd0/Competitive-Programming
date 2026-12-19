@@ -1667,6 +1667,14 @@
       "tags": [
         "Strings"
       ]
+    },
+    "delete-middle-of-linked-list": {
+      "name": "Delete Middle of Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "two-pointer-algorithm"
+      ]
     }
   }
 }

@@ -2,7 +2,7 @@
 
 # ⚡ Competitive-Programming
 
-<img src=".github/assets/hero_total_a5c46bf1.svg" alt="Total Questions Solved: 181" width="100%" />
+<img src=".github/assets/hero_total_207788be.svg" alt="Total Questions Solved: 182" width="100%" />
 
 </div>
 
@@ -11,9 +11,9 @@
 ## 🏆 Platform Highlights
 
 <p align="center">
-  <a href="#platform-leetcode"><img src=".github/assets/platform_leetcode_a5c46bf1.svg" alt="LeetCode: 126" width="276" /></a>
-  <a href="#platform-geeksforgeeks"><img src=".github/assets/platform_gfg_a5c46bf1.svg" alt="GeeksforGeeks: 54" width="276" /></a>
-  <a href="#platform-interviewbit"><img src=".github/assets/platform_interviewbit_a5c46bf1.svg" alt="InterviewBit: 1" width="276" /></a>
+  <a href="#platform-leetcode"><img src=".github/assets/platform_leetcode_207788be.svg" alt="LeetCode: 126" width="276" /></a>
+  <a href="#platform-geeksforgeeks"><img src=".github/assets/platform_gfg_207788be.svg" alt="GeeksforGeeks: 55" width="276" /></a>
+  <a href="#platform-interviewbit"><img src=".github/assets/platform_interviewbit_207788be.svg" alt="InterviewBit: 1" width="276" /></a>
 </p>
 
 ---
@@ -23,24 +23,24 @@
 > Programs grouped by primary algorithmic paradigm & data structure. Click any card to inspect its solved problems.
 
 <p align="center">
-  <a href="#topic-linked-list"><img src=".github/assets/param_linked-list_a5c46bf1.svg" alt="Linked List: 29" width="206" /></a>
-  <a href="#topic-dynamic-programming"><img src=".github/assets/param_dynamic-programming_a5c46bf1.svg" alt="Dynamic Programming: 20" width="206" /></a>
-  <a href="#topic-math-number-theory"><img src=".github/assets/param_math-number-theory_a5c46bf1.svg" alt="Math &amp; Number Theory: 19" width="206" /></a>
-  <a href="#topic-hashing"><img src=".github/assets/param_hashing_a5c46bf1.svg" alt="Hashing: 15" width="206" /></a>
-  <a href="#topic-sliding-window"><img src=".github/assets/param_sliding-window_a5c46bf1.svg" alt="Sliding Window: 11" width="206" /></a>
-  <a href="#topic-strings"><img src=".github/assets/param_strings_a5c46bf1.svg" alt="Strings: 11" width="206" /></a>
-  <a href="#topic-arrays"><img src=".github/assets/param_arrays_a5c46bf1.svg" alt="Arrays: 9" width="206" /></a>
-  <a href="#topic-recursion-backtracking"><img src=".github/assets/param_recursion-backtracking_a5c46bf1.svg" alt="Recursion &amp; Backtracking: 9" width="206" /></a>
-  <a href="#topic-two-pointers"><img src=".github/assets/param_two-pointers_a5c46bf1.svg" alt="Two Pointers: 9" width="206" /></a>
-  <a href="#topic-binary-search"><img src=".github/assets/param_binary-search_a5c46bf1.svg" alt="Binary Search: 8" width="206" /></a>
-  <a href="#topic-heap-priority-queue"><img src=".github/assets/param_heap-priority-queue_a5c46bf1.svg" alt="Heap / Priority Queue: 8" width="206" /></a>
-  <a href="#topic-prefix-sum"><img src=".github/assets/param_prefix-sum_a5c46bf1.svg" alt="Prefix Sum: 7" width="206" /></a>
-  <a href="#topic-stack-queue"><img src=".github/assets/param_stack-queue_a5c46bf1.svg" alt="Stack &amp; Queue: 7" width="206" /></a>
-  <a href="#topic-trees-graphs"><img src=".github/assets/param_trees-graphs_a5c46bf1.svg" alt="Trees &amp; Graphs: 6" width="206" /></a>
-  <a href="#topic-matrix-2d-arrays"><img src=".github/assets/param_matrix-2d-arrays_a5c46bf1.svg" alt="Matrix / 2D Arrays: 4" width="206" /></a>
-  <a href="#topic-sorting"><img src=".github/assets/param_sorting_a5c46bf1.svg" alt="Sorting: 4" width="206" /></a>
-  <a href="#topic-bit-manipulation"><img src=".github/assets/param_bit-manipulation_a5c46bf1.svg" alt="Bit Manipulation: 3" width="206" /></a>
-  <a href="#topic-fundamentals-design"><img src=".github/assets/param_fundamentals-design_a5c46bf1.svg" alt="Fundamentals &amp; Design: 2" width="206" /></a>
+  <a href="#topic-linked-list"><img src=".github/assets/param_linked-list_207788be.svg" alt="Linked List: 30" width="206" /></a>
+  <a href="#topic-dynamic-programming"><img src=".github/assets/param_dynamic-programming_207788be.svg" alt="Dynamic Programming: 20" width="206" /></a>
+  <a href="#topic-math-number-theory"><img src=".github/assets/param_math-number-theory_207788be.svg" alt="Math &amp; Number Theory: 19" width="206" /></a>
+  <a href="#topic-hashing"><img src=".github/assets/param_hashing_207788be.svg" alt="Hashing: 15" width="206" /></a>
+  <a href="#topic-sliding-window"><img src=".github/assets/param_sliding-window_207788be.svg" alt="Sliding Window: 11" width="206" /></a>
+  <a href="#topic-strings"><img src=".github/assets/param_strings_207788be.svg" alt="Strings: 11" width="206" /></a>
+  <a href="#topic-arrays"><img src=".github/assets/param_arrays_207788be.svg" alt="Arrays: 9" width="206" /></a>
+  <a href="#topic-recursion-backtracking"><img src=".github/assets/param_recursion-backtracking_207788be.svg" alt="Recursion &amp; Backtracking: 9" width="206" /></a>
+  <a href="#topic-two-pointers"><img src=".github/assets/param_two-pointers_207788be.svg" alt="Two Pointers: 9" width="206" /></a>
+  <a href="#topic-binary-search"><img src=".github/assets/param_binary-search_207788be.svg" alt="Binary Search: 8" width="206" /></a>
+  <a href="#topic-heap-priority-queue"><img src=".github/assets/param_heap-priority-queue_207788be.svg" alt="Heap / Priority Queue: 8" width="206" /></a>
+  <a href="#topic-prefix-sum"><img src=".github/assets/param_prefix-sum_207788be.svg" alt="Prefix Sum: 7" width="206" /></a>
+  <a href="#topic-stack-queue"><img src=".github/assets/param_stack-queue_207788be.svg" alt="Stack &amp; Queue: 7" width="206" /></a>
+  <a href="#topic-trees-graphs"><img src=".github/assets/param_trees-graphs_207788be.svg" alt="Trees &amp; Graphs: 6" width="206" /></a>
+  <a href="#topic-matrix-2d-arrays"><img src=".github/assets/param_matrix-2d-arrays_207788be.svg" alt="Matrix / 2D Arrays: 4" width="206" /></a>
+  <a href="#topic-sorting"><img src=".github/assets/param_sorting_207788be.svg" alt="Sorting: 4" width="206" /></a>
+  <a href="#topic-bit-manipulation"><img src=".github/assets/param_bit-manipulation_207788be.svg" alt="Bit Manipulation: 3" width="206" /></a>
+  <a href="#topic-fundamentals-design"><img src=".github/assets/param_fundamentals-design_207788be.svg" alt="Fundamentals &amp; Design: 2" width="206" /></a>
 </p>
 
 ---
@@ -48,12 +48,12 @@
 ## 📊 Visual Portfolio Analytics
 
 <p align="center">
-  <img src=".github/assets/chart_platforms_a5c46bf1.svg" alt="Platform Distribution Pie Chart" width="430" />
-  <img src=".github/assets/chart_difficulty_a5c46bf1.svg" alt="Difficulty Breakdown Pie Chart" width="430" />
+  <img src=".github/assets/chart_platforms_207788be.svg" alt="Platform Distribution Pie Chart" width="430" />
+  <img src=".github/assets/chart_difficulty_207788be.svg" alt="Difficulty Breakdown Pie Chart" width="430" />
 </p>
 <p align="center">
-  <img src=".github/assets/chart_languages_a5c46bf1.svg" alt="Language Distribution Pie Chart" width="430" />
-  <img src=".github/assets/chart_topics_a5c46bf1.svg" alt="Programming Parameters Pie Chart" width="430" />
+  <img src=".github/assets/chart_languages_207788be.svg" alt="Language Distribution Pie Chart" width="430" />
+  <img src=".github/assets/chart_topics_207788be.svg" alt="Programming Parameters Pie Chart" width="430" />
 </p>
 
 ---
@@ -95,39 +95,40 @@
 ## 📚 Problem Explorer by Programming Parameter
 
 <details id="topic-linked-list">
-<summary><b>Linked List</b> — <code>29</code> solved <sub>(Pointers, reversal, cycles & merging)</sub></summary>
+<summary><b>Linked List</b> — <code>30</code> solved <sub>(Pointers, reversal, cycles & merging)</sub></summary>
 
 | # | Platform | Problem | Difficulty | Languages | Solution |
 | :---: | :---: | :--- | :---: | :---: | :--- |
 | 1 | **GeeksforGeeks** | [Array to Linked List](https://www.geeksforgeeks.org/problems/introduction-to-linked-list/1) | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Array%20to%20Linked%20List) |
 | 2 | **GeeksforGeeks** | [Delete Alternate Nodes](https://www.geeksforgeeks.org/problems/delete-alternate-nodes/1) | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Delete%20Alternate%20Nodes) |
-| 3 | **GeeksforGeeks** | [Delete Node Without Linked List Head](https://www.geeksforgeeks.org/problems/delete-without-head-pointer/1) | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Delete%20Node%20Without%20Linked%20List%20Head) |
-| 4 | **GeeksforGeeks** | [Delete Nodes with Greater on Right](https://www.geeksforgeeks.org/problems/delete-nodes-having-greater-value-on-right/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Delete%20Nodes%20with%20Greater%20on%20Right) |
-| 5 | **GeeksforGeeks** | [Frequency in Linked List](https://www.geeksforgeeks.org/problems/occurence-of-an-integer-in-a-linked-list/1) | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Frequency%20in%20Linked%20List) |
-| 6 | **GeeksforGeeks** | [Intersection in Y Shaped Lists](https://www.geeksforgeeks.org/problems/intersection-point-in-y-shapped-linked-lists/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Intersection%20in%20Y%20Shaped%20Lists) |
-| 7 | **GeeksforGeeks** | [Linked List in Zig-Zag fashion](https://www.geeksforgeeks.org/problems/linked-list-in-zig-zag-fashion/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Linked%20List%20in%20Zig-Zag%20fashion) |
-| 8 | **GeeksforGeeks** | [Multiply Two Linked Lists](https://www.geeksforgeeks.org/problems/multiply-two-linked-lists/1) | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Multiply%20Two%20Linked%20Lists) |
-| 9 | **GeeksforGeeks** | [Remove duplicates from a sorted DLL](https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1) | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Remove%20duplicates%20from%20a%20sorted%20DLL) |
-| 10 | **GeeksforGeeks** | [Remove Duplicates from Linked List](https://www.geeksforgeeks.org/problems/remove-duplicates-from-an-unsorted-linked-list/1) | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Remove%20Duplicates%20from%20Linked%20List) |
-| 11 | **GeeksforGeeks** | [Reverse a Doubly Linked List](https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Reverse%20a%20Doubly%20Linked%20List) |
-| 12 | **GeeksforGeeks** | [Sort Llinked List of 0s, 1s and 2s](https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1) | 🟡 Medium | `C++, Java` | [Code](Geeks%20For%20Geeks/Sort%20Llinked%20List%20of%200s-%201s%20and%202s) |
-| 13 | **LeetCode** | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | 🟡 Medium | `Java` | [Code](leetcode/2-add-two-numbers) |
-| 14 | **LeetCode** | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | 🟡 Medium | `Java` | [Code](leetcode/237-delete-node-in-a-linked-list) |
-| 15 | **LeetCode** | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | 🟡 Medium | `Java` | [Code](leetcode/2095-delete-the-middle-node-of-a-linked-list) |
-| 16 | **LeetCode** | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | 🟡 Medium | `C, Java` | [Code](leetcode/707-design-linked-list) |
-| 17 | **LeetCode** | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | 🟢 Easy | `Java` | [Code](leetcode/160-intersection-of-two-linked-lists) |
-| 18 | **LeetCode** | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 🟢 Easy | `Java` | [Code](leetcode/141-linked-list-cycle) |
-| 19 | **LeetCode** | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | 🟡 Medium | `Java` | [Code](leetcode/142-linked-list-cycle-ii) |
-| 20 | **LeetCode** | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | `C, Java` | [Code](leetcode/21-merge-two-sorted-lists) |
-| 21 | **LeetCode** | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | 🟢 Easy | `Java` | [Code](leetcode/908-middle-of-the-linked-list) |
-| 22 | **LeetCode** | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | 🟡 Medium | `Java` | [Code](leetcode/328-odd-even-linked-list) |
-| 23 | **LeetCode** | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | 🟢 Easy | `Java` | [Code](leetcode/83-remove-duplicates-from-sorted-list) |
-| 24 | **LeetCode** | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | 🟢 Easy | `Java` | [Code](leetcode/203-remove-linked-list-elements) |
-| 25 | **LeetCode** | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | 🟡 Medium | `Java` | [Code](leetcode/2487-remove-nodes-from-linked-list) |
-| 26 | **LeetCode** | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 Medium | `Java` | [Code](leetcode/19-remove-nth-node-from-end-of-list) |
-| 27 | **LeetCode** | [Reorder List](https://leetcode.com/problems/reorder-list/) | 🟡 Medium | `C` | [Code](leetcode/143-reorder-list) |
-| 28 | **LeetCode** | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 🟢 Easy | `Java` | [Code](leetcode/206-reverse-linked-list) |
-| 29 | **LeetCode** | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | 🟡 Medium | `C++, Java` | [Code](leetcode/24-swap-nodes-in-pairs) |
+| 3 | **GeeksforGeeks** | [Delete Middle of Linked List](https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1) | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Delete%20Middle%20of%20Linked%20List) |
+| 4 | **GeeksforGeeks** | [Delete Node Without Linked List Head](https://www.geeksforgeeks.org/problems/delete-without-head-pointer/1) | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Delete%20Node%20Without%20Linked%20List%20Head) |
+| 5 | **GeeksforGeeks** | [Delete Nodes with Greater on Right](https://www.geeksforgeeks.org/problems/delete-nodes-having-greater-value-on-right/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Delete%20Nodes%20with%20Greater%20on%20Right) |
+| 6 | **GeeksforGeeks** | [Frequency in Linked List](https://www.geeksforgeeks.org/problems/occurence-of-an-integer-in-a-linked-list/1) | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Frequency%20in%20Linked%20List) |
+| 7 | **GeeksforGeeks** | [Intersection in Y Shaped Lists](https://www.geeksforgeeks.org/problems/intersection-point-in-y-shapped-linked-lists/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Intersection%20in%20Y%20Shaped%20Lists) |
+| 8 | **GeeksforGeeks** | [Linked List in Zig-Zag fashion](https://www.geeksforgeeks.org/problems/linked-list-in-zig-zag-fashion/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Linked%20List%20in%20Zig-Zag%20fashion) |
+| 9 | **GeeksforGeeks** | [Multiply Two Linked Lists](https://www.geeksforgeeks.org/problems/multiply-two-linked-lists/1) | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Multiply%20Two%20Linked%20Lists) |
+| 10 | **GeeksforGeeks** | [Remove duplicates from a sorted DLL](https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1) | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Remove%20duplicates%20from%20a%20sorted%20DLL) |
+| 11 | **GeeksforGeeks** | [Remove Duplicates from Linked List](https://www.geeksforgeeks.org/problems/remove-duplicates-from-an-unsorted-linked-list/1) | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Remove%20Duplicates%20from%20Linked%20List) |
+| 12 | **GeeksforGeeks** | [Reverse a Doubly Linked List](https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Reverse%20a%20Doubly%20Linked%20List) |
+| 13 | **GeeksforGeeks** | [Sort Llinked List of 0s, 1s and 2s](https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1) | 🟡 Medium | `C++, Java` | [Code](Geeks%20For%20Geeks/Sort%20Llinked%20List%20of%200s-%201s%20and%202s) |
+| 14 | **LeetCode** | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | 🟡 Medium | `Java` | [Code](leetcode/2-add-two-numbers) |
+| 15 | **LeetCode** | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | 🟡 Medium | `Java` | [Code](leetcode/237-delete-node-in-a-linked-list) |
+| 16 | **LeetCode** | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | 🟡 Medium | `Java` | [Code](leetcode/2095-delete-the-middle-node-of-a-linked-list) |
+| 17 | **LeetCode** | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | 🟡 Medium | `C, Java` | [Code](leetcode/707-design-linked-list) |
+| 18 | **LeetCode** | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | 🟢 Easy | `Java` | [Code](leetcode/160-intersection-of-two-linked-lists) |
+| 19 | **LeetCode** | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 🟢 Easy | `Java` | [Code](leetcode/141-linked-list-cycle) |
+| 20 | **LeetCode** | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | 🟡 Medium | `Java` | [Code](leetcode/142-linked-list-cycle-ii) |
+| 21 | **LeetCode** | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | `C, Java` | [Code](leetcode/21-merge-two-sorted-lists) |
+| 22 | **LeetCode** | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | 🟢 Easy | `Java` | [Code](leetcode/908-middle-of-the-linked-list) |
+| 23 | **LeetCode** | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | 🟡 Medium | `Java` | [Code](leetcode/328-odd-even-linked-list) |
+| 24 | **LeetCode** | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | 🟢 Easy | `Java` | [Code](leetcode/83-remove-duplicates-from-sorted-list) |
+| 25 | **LeetCode** | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | 🟢 Easy | `Java` | [Code](leetcode/203-remove-linked-list-elements) |
+| 26 | **LeetCode** | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | 🟡 Medium | `Java` | [Code](leetcode/2487-remove-nodes-from-linked-list) |
+| 27 | **LeetCode** | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 Medium | `Java` | [Code](leetcode/19-remove-nth-node-from-end-of-list) |
+| 28 | **LeetCode** | [Reorder List](https://leetcode.com/problems/reorder-list/) | 🟡 Medium | `C` | [Code](leetcode/143-reorder-list) |
+| 29 | **LeetCode** | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 🟢 Easy | `Java` | [Code](leetcode/206-reverse-linked-list) |
+| 30 | **LeetCode** | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | 🟡 Medium | `C++, Java` | [Code](leetcode/24-swap-nodes-in-pairs) |
 
 </details>
 
@@ -558,7 +559,7 @@
 </details>
 
 <details id="platform-geeksforgeeks">
-<summary><b>GeeksforGeeks</b> — <code>54</code> solved (Easy: 38 · Medium: 16 · Hard: 0)</summary>
+<summary><b>GeeksforGeeks</b> — <code>55</code> solved (Easy: 39 · Medium: 16 · Hard: 0)</summary>
 
 | # | Problem | Parameter | Difficulty | Languages | Solution |
 | :---: | :--- | :--- | :---: | :---: | :--- |
@@ -573,49 +574,50 @@
 | 9 | [Count Set Bits](https://www.geeksforgeeks.org/problems/set-bits0143/1) | Bit Manipulation | 🟢 Easy | `JavaScript` | [Code](Geeks%20For%20Geeks/Count%20Set%20Bits) |
 | 10 | [Decision Making](https://www.geeksforgeeks.org/problems/decision-making/1) | Fundamentals & Design | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Decision%20Making) |
 | 11 | [Delete Alternate Nodes](https://www.geeksforgeeks.org/problems/delete-alternate-nodes/1) | Linked List | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Delete%20Alternate%20Nodes) |
-| 12 | [Delete Node Without Linked List Head](https://www.geeksforgeeks.org/problems/delete-without-head-pointer/1) | Linked List | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Delete%20Node%20Without%20Linked%20List%20Head) |
-| 13 | [Delete Nodes with Greater on Right](https://www.geeksforgeeks.org/problems/delete-nodes-having-greater-value-on-right/1) | Linked List | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Delete%20Nodes%20with%20Greater%20on%20Right) |
-| 14 | [Factorial](https://www.geeksforgeeks.org/problems/factorial5739/1) | Math & Number Theory | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Factorial) |
-| 15 | [First Occurrence in Sorted](https://www.geeksforgeeks.org/problems/binary-search-1587115620/1) | Binary Search | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/First%20Occurrence%20in%20Sorted) |
-| 16 | [Frequency in Linked List](https://www.geeksforgeeks.org/problems/occurence-of-an-integer-in-a-linked-list/1) | Linked List | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Frequency%20in%20Linked%20List) |
-| 17 | [Frequency of Element](https://www.geeksforgeeks.org/problems/find-the-frequency/1) | Hashing | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Frequency%20of%20Element) |
-| 18 | [Friends Pairing Problem](https://www.geeksforgeeks.org/problems/friends-pairing-problem5425/1) | Recursion & Backtracking | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Friends%20Pairing%20Problem) |
-| 19 | [Heap Sort](https://www.geeksforgeeks.org/problems/heap-sort/1) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Heap%20Sort) |
-| 20 | [Intersection in Y Shaped Lists](https://www.geeksforgeeks.org/problems/intersection-point-in-y-shapped-linked-lists/1) | Linked List | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Intersection%20in%20Y%20Shaped%20Lists) |
-| 21 | [K Closest in Sorted Array](https://www.geeksforgeeks.org/problems/k-closest-elements3619/1) | Binary Search | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/K%20Closest%20in%20Sorted%20Array) |
-| 22 | [k Largest Elements](https://www.geeksforgeeks.org/problems/k-largest-elements4206/1) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/k%20Largest%20Elements) |
-| 23 | [K Sized Subarray Maximum](https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1) | Stack & Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/K%20Sized%20Subarray%20Maximum) |
-| 24 | [K-th Missing in Natural Numbers](https://www.geeksforgeeks.org/problems/k-th-missing-element-in-natural-numbers/1) | Sorting | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/K-th%20Missing%20in%20Natural%20Numbers) |
-| 25 | [Kth Largest in Stream](https://www.geeksforgeeks.org/problems/kth-largest-element-in-a-stream2220/1) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Kth%20Largest%20in%20Stream) |
-| 26 | [Kth Smallest](https://www.geeksforgeeks.org/problems/kth-smallest-element5635/1) | Binary Search | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Kth%20Smallest) |
-| 27 | [Largest in Array](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1) | Arrays | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Largest%20in%20Array) |
-| 28 | [Linked List in Zig-Zag fashion](https://www.geeksforgeeks.org/problems/linked-list-in-zig-zag-fashion/1) | Linked List | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Linked%20List%20in%20Zig-Zag%20fashion) |
-| 29 | [Min and Max in Array](https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1) | Arrays | 🟢 Easy | `C++, Java` | [Code](Geeks%20For%20Geeks/Min%20and%20Max%20in%20Array) |
-| 30 | [Min Cost to Connect Ropes](https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Min%20Cost%20to%20Connect%20Ropes) |
-| 31 | [Most Frequent in a Limited Range Array](https://www.geeksforgeeks.org/problems/maximum-repeating-number4858/1) | Hashing | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Most%20Frequent%20in%20a%20Limited%20Range%20Array) |
-| 32 | [Multiply Two Linked Lists](https://www.geeksforgeeks.org/problems/multiply-two-linked-lists/1) | Linked List | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Multiply%20Two%20Linked%20Lists) |
-| 33 | [Next Greater Element](https://www.geeksforgeeks.org/problems/next-larger-element-1587115620/1) | Stack & Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Next%20Greater%20Element) |
-| 34 | [Next Permutation](https://www.geeksforgeeks.org/problems/next-permutation5226/1) | Arrays | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Next%20Permutation) |
-| 35 | [Nth Fibonacci Using Recursion](https://www.geeksforgeeks.org/problems/fibonacci-using-recursion/1) | Recursion & Backtracking | 🟢 Easy | `Python` | [Code](Geeks%20For%20Geeks/Nth%20Fibonacci%20Using%20Recursion) |
-| 36 | Odd or Even | Bit Manipulation | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Odd%20or%20Even) |
-| 37 | [Palindrome Array](https://www.geeksforgeeks.org/problems/perfect-arrays4645/1) | Arrays | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Palindrome%20Array) |
-| 38 | [Palindrome Number](https://www.geeksforgeeks.org/problems/palindrome0746/1) | Strings | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Palindrome%20Number) |
-| 39 | [Permute Arrays for Sum Threshold](https://www.geeksforgeeks.org/problems/permutations-in-array1747/1) | Sorting | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Permute%20Arrays%20for%20Sum%20Threshold) |
-| 40 | [Power Using Recursion](https://www.geeksforgeeks.org/problems/power-using-recursion/1) | Recursion & Backtracking | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Power%20Using%20Recursion) |
-| 41 | [Prime Number](https://www.geeksforgeeks.org/problems/prime-number2314/1) | Math & Number Theory | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Prime%20Number) |
-| 42 | [Print GFG n times](https://www.geeksforgeeks.org/problems/print-gfg-n-times/1) | Fundamentals & Design | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Print%20GFG%20n%20times) |
-| 43 | [Remove duplicates from a sorted DLL](https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1) | Linked List | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Remove%20duplicates%20from%20a%20sorted%20DLL) |
-| 44 | [Remove Duplicates from Linked List](https://www.geeksforgeeks.org/problems/remove-duplicates-from-an-unsorted-linked-list/1) | Linked List | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Remove%20Duplicates%20from%20Linked%20List) |
-| 45 | [Reverse a Doubly Linked List](https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | Linked List | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Reverse%20a%20Doubly%20Linked%20List) |
-| 46 | [Reverse Array](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | Arrays | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Reverse%20Array) |
-| 47 | [Rotate Array by One](https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1) | Arrays | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Rotate%20Array%20by%20One) |
-| 48 | [Sort Llinked List of 0s, 1s and 2s](https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1) | Linked List | 🟡 Medium | `C++, Java` | [Code](Geeks%20For%20Geeks/Sort%20Llinked%20List%20of%200s-%201s%20and%202s) |
-| 49 | [String Duplicates Removal](https://www.geeksforgeeks.org/problems/remove-all-duplicates-from-a-given-string4321/1) | Strings | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/String%20Duplicates%20Removal) |
-| 50 | [Sum of Array](https://www.geeksforgeeks.org/problems/sum-all-array-elements/1) | Arrays | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Sum%20of%20Array) |
-| 51 | [Sum Of Digits](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | Math & Number Theory | 🟢 Easy | `JavaScript` | [Code](Geeks%20For%20Geeks/Sum%20Of%20Digits) |
-| 52 | [Sum of Natural Numbers](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | Math & Number Theory | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Sum%20of%20Natural%20Numbers) |
-| 53 | [Toggle Case](https://www.geeksforgeeks.org/problems/toggle-case/1) | Strings | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Toggle%20Case) |
-| 54 | [Ways To Tile A Floor](https://www.geeksforgeeks.org/problems/ways-to-tile-a-floor5836/1) | Dynamic Programming | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Ways%20To%20Tile%20A%20Floor) |
+| 12 | [Delete Middle of Linked List](https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1) | Linked List | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Delete%20Middle%20of%20Linked%20List) |
+| 13 | [Delete Node Without Linked List Head](https://www.geeksforgeeks.org/problems/delete-without-head-pointer/1) | Linked List | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Delete%20Node%20Without%20Linked%20List%20Head) |
+| 14 | [Delete Nodes with Greater on Right](https://www.geeksforgeeks.org/problems/delete-nodes-having-greater-value-on-right/1) | Linked List | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Delete%20Nodes%20with%20Greater%20on%20Right) |
+| 15 | [Factorial](https://www.geeksforgeeks.org/problems/factorial5739/1) | Math & Number Theory | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Factorial) |
+| 16 | [First Occurrence in Sorted](https://www.geeksforgeeks.org/problems/binary-search-1587115620/1) | Binary Search | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/First%20Occurrence%20in%20Sorted) |
+| 17 | [Frequency in Linked List](https://www.geeksforgeeks.org/problems/occurence-of-an-integer-in-a-linked-list/1) | Linked List | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Frequency%20in%20Linked%20List) |
+| 18 | [Frequency of Element](https://www.geeksforgeeks.org/problems/find-the-frequency/1) | Hashing | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Frequency%20of%20Element) |
+| 19 | [Friends Pairing Problem](https://www.geeksforgeeks.org/problems/friends-pairing-problem5425/1) | Recursion & Backtracking | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Friends%20Pairing%20Problem) |
+| 20 | [Heap Sort](https://www.geeksforgeeks.org/problems/heap-sort/1) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Heap%20Sort) |
+| 21 | [Intersection in Y Shaped Lists](https://www.geeksforgeeks.org/problems/intersection-point-in-y-shapped-linked-lists/1) | Linked List | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Intersection%20in%20Y%20Shaped%20Lists) |
+| 22 | [K Closest in Sorted Array](https://www.geeksforgeeks.org/problems/k-closest-elements3619/1) | Binary Search | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/K%20Closest%20in%20Sorted%20Array) |
+| 23 | [k Largest Elements](https://www.geeksforgeeks.org/problems/k-largest-elements4206/1) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/k%20Largest%20Elements) |
+| 24 | [K Sized Subarray Maximum](https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1) | Stack & Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/K%20Sized%20Subarray%20Maximum) |
+| 25 | [K-th Missing in Natural Numbers](https://www.geeksforgeeks.org/problems/k-th-missing-element-in-natural-numbers/1) | Sorting | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/K-th%20Missing%20in%20Natural%20Numbers) |
+| 26 | [Kth Largest in Stream](https://www.geeksforgeeks.org/problems/kth-largest-element-in-a-stream2220/1) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Kth%20Largest%20in%20Stream) |
+| 27 | [Kth Smallest](https://www.geeksforgeeks.org/problems/kth-smallest-element5635/1) | Binary Search | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Kth%20Smallest) |
+| 28 | [Largest in Array](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1) | Arrays | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Largest%20in%20Array) |
+| 29 | [Linked List in Zig-Zag fashion](https://www.geeksforgeeks.org/problems/linked-list-in-zig-zag-fashion/1) | Linked List | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Linked%20List%20in%20Zig-Zag%20fashion) |
+| 30 | [Min and Max in Array](https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1) | Arrays | 🟢 Easy | `C++, Java` | [Code](Geeks%20For%20Geeks/Min%20and%20Max%20in%20Array) |
+| 31 | [Min Cost to Connect Ropes](https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Min%20Cost%20to%20Connect%20Ropes) |
+| 32 | [Most Frequent in a Limited Range Array](https://www.geeksforgeeks.org/problems/maximum-repeating-number4858/1) | Hashing | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Most%20Frequent%20in%20a%20Limited%20Range%20Array) |
+| 33 | [Multiply Two Linked Lists](https://www.geeksforgeeks.org/problems/multiply-two-linked-lists/1) | Linked List | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Multiply%20Two%20Linked%20Lists) |
+| 34 | [Next Greater Element](https://www.geeksforgeeks.org/problems/next-larger-element-1587115620/1) | Stack & Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Next%20Greater%20Element) |
+| 35 | [Next Permutation](https://www.geeksforgeeks.org/problems/next-permutation5226/1) | Arrays | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Next%20Permutation) |
+| 36 | [Nth Fibonacci Using Recursion](https://www.geeksforgeeks.org/problems/fibonacci-using-recursion/1) | Recursion & Backtracking | 🟢 Easy | `Python` | [Code](Geeks%20For%20Geeks/Nth%20Fibonacci%20Using%20Recursion) |
+| 37 | Odd or Even | Bit Manipulation | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Odd%20or%20Even) |
+| 38 | [Palindrome Array](https://www.geeksforgeeks.org/problems/perfect-arrays4645/1) | Arrays | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Palindrome%20Array) |
+| 39 | [Palindrome Number](https://www.geeksforgeeks.org/problems/palindrome0746/1) | Strings | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Palindrome%20Number) |
+| 40 | [Permute Arrays for Sum Threshold](https://www.geeksforgeeks.org/problems/permutations-in-array1747/1) | Sorting | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Permute%20Arrays%20for%20Sum%20Threshold) |
+| 41 | [Power Using Recursion](https://www.geeksforgeeks.org/problems/power-using-recursion/1) | Recursion & Backtracking | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Power%20Using%20Recursion) |
+| 42 | [Prime Number](https://www.geeksforgeeks.org/problems/prime-number2314/1) | Math & Number Theory | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Prime%20Number) |
+| 43 | [Print GFG n times](https://www.geeksforgeeks.org/problems/print-gfg-n-times/1) | Fundamentals & Design | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Print%20GFG%20n%20times) |
+| 44 | [Remove duplicates from a sorted DLL](https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1) | Linked List | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Remove%20duplicates%20from%20a%20sorted%20DLL) |
+| 45 | [Remove Duplicates from Linked List](https://www.geeksforgeeks.org/problems/remove-duplicates-from-an-unsorted-linked-list/1) | Linked List | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Remove%20Duplicates%20from%20Linked%20List) |
+| 46 | [Reverse a Doubly Linked List](https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | Linked List | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Reverse%20a%20Doubly%20Linked%20List) |
+| 47 | [Reverse Array](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | Arrays | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Reverse%20Array) |
+| 48 | [Rotate Array by One](https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1) | Arrays | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Rotate%20Array%20by%20One) |
+| 49 | [Sort Llinked List of 0s, 1s and 2s](https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1) | Linked List | 🟡 Medium | `C++, Java` | [Code](Geeks%20For%20Geeks/Sort%20Llinked%20List%20of%200s-%201s%20and%202s) |
+| 50 | [String Duplicates Removal](https://www.geeksforgeeks.org/problems/remove-all-duplicates-from-a-given-string4321/1) | Strings | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/String%20Duplicates%20Removal) |
+| 51 | [Sum of Array](https://www.geeksforgeeks.org/problems/sum-all-array-elements/1) | Arrays | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Sum%20of%20Array) |
+| 52 | [Sum Of Digits](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | Math & Number Theory | 🟢 Easy | `JavaScript` | [Code](Geeks%20For%20Geeks/Sum%20Of%20Digits) |
+| 53 | [Sum of Natural Numbers](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | Math & Number Theory | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Sum%20of%20Natural%20Numbers) |
+| 54 | [Toggle Case](https://www.geeksforgeeks.org/problems/toggle-case/1) | Strings | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Toggle%20Case) |
+| 55 | [Ways To Tile A Floor](https://www.geeksforgeeks.org/problems/ways-to-tile-a-floor5836/1) | Dynamic Programming | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Ways%20To%20Tile%20A%20Floor) |
 
 </details>
 
