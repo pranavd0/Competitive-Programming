@@ -1,0 +1,18 @@
+{
+  "problemTitle": "Delete Middle of Linked List",
+  "problemUrl": "https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1",
+  "platform": "GeeksforGeeks",
+  "difficulty": "Easy",
+  "language": "C++",
+  "runtime": "0.24 s",
+  "memoryUsage": "N/A",
+  "tags": [
+    "Flipkart",
+    "Amazon",
+    "Microsoft",
+    "Linked List",
+    "two-pointer-algorithm"
+  ],
+  "submissionId": "awbjxu",
+  "submissionTimestamp": "2026-12-19T18:10:45.867Z"
+}
