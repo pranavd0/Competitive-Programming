@@ -1651,6 +1651,13 @@
         "Queue",
         "Deque"
       ]
+    },
+    "merge-two-strings2736": {
+      "name": "Alternate Merge Two Strings",
+      "difficulty": "Basic",
+      "tags": [
+        "Strings"
+      ]
     }
   }
 }
