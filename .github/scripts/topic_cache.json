@@ -1256,6 +1256,15 @@
         "Linked List",
         "Two Pointers"
       ]
+    },
+    "counting-bits": {
+      "frontendId": "338",
+      "title": "Counting Bits",
+      "difficulty": "Easy",
+      "tags": [
+        "Dynamic Programming",
+        "Bit Manipulation"
+      ]
     }
   },
   "gfg": {
