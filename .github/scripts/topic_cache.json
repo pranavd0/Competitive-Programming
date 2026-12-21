@@ -1265,6 +1265,15 @@
         "Dynamic Programming",
         "Bit Manipulation"
       ]
+    },
+    "move-zeroes": {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ]
     }
   },
   "gfg": {
