@@ -10,29 +10,15 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-
-        // Previous node starts as null
-        ListNode previous = null;
-
-        // Current node starts from head
-        ListNode current = head;
-
-        while (current != null) {
-
-            // 1. Save the next node
-            ListNode next = current.next;
-
-            // 2. Reverse the link
-            current.next = previous;
-
-            // 3. Move previous forward
-            previous = current;
-
-            // 4. Move current forward
-            current = next;
+        ListNode prev= null;
+        ListNode current=head;
+        ListNode next;
+        while(current!=null){
+            next=current.next;
+            current.next=prev;
+            prev=current;
+            current=next;
         }
-
-        // Previous becomes the new head
-        return previous;
+        return prev;
     }
 }
