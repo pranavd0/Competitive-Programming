@@ -1313,6 +1313,18 @@
         "Math",
         "String"
       ]
+    },
+    "minimum-deletions-for-at-most-k-distinct-characters": {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Greedy",
+        "Sorting",
+        "Counting"
+      ]
     }
   },
   "gfg": {
