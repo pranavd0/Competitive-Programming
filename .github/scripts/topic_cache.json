@@ -1274,6 +1274,15 @@
         "Array",
         "Two Pointers"
       ]
+    },
+    "reverse-words-in-a-string": {
+      "frontendId": "151",
+      "title": "Reverse Words in a String",
+      "difficulty": "Medium",
+      "tags": [
+        "Two Pointers",
+        "String"
+      ]
     }
   },
   "gfg": {
