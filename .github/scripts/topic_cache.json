@@ -1293,6 +1293,17 @@
         "Dynamic Programming",
         "Sliding Window"
       ]
+    },
+    "max-consecutive-ones-iii": {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ]
     }
   },
   "gfg": {
