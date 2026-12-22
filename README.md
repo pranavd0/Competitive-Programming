@@ -2,7 +2,7 @@
 
 # ⚡ Competitive-Programming
 
-<img src=".github/assets/hero_total_915cdca3.svg" alt="Total Questions Solved: 185" width="100%" />
+<img src=".github/assets/hero_total_5bd881df.svg" alt="Total Questions Solved: 185" width="100%" />
 
 </div>
 
@@ -11,9 +11,9 @@
 ## 🏆 Platform Highlights
 
 <p align="center">
-  <a href="#platform-leetcode"><img src=".github/assets/platform_leetcode_915cdca3.svg" alt="LeetCode: 128" width="276" /></a>
-  <a href="#platform-geeksforgeeks"><img src=".github/assets/platform_gfg_915cdca3.svg" alt="GeeksforGeeks: 56" width="276" /></a>
-  <a href="#platform-interviewbit"><img src=".github/assets/platform_interviewbit_915cdca3.svg" alt="InterviewBit: 1" width="276" /></a>
+  <a href="#platform-leetcode"><img src=".github/assets/platform_leetcode_5bd881df.svg" alt="LeetCode: 128" width="276" /></a>
+  <a href="#platform-geeksforgeeks"><img src=".github/assets/platform_gfg_5bd881df.svg" alt="GeeksforGeeks: 56" width="276" /></a>
+  <a href="#platform-interviewbit"><img src=".github/assets/platform_interviewbit_5bd881df.svg" alt="InterviewBit: 1" width="276" /></a>
 </p>
 
 ---
@@ -23,24 +23,24 @@
 > Programs grouped by primary algorithmic paradigm & data structure. Click any card to inspect its solved problems.
 
 <p align="center">
-  <a href="#topic-linked-list"><img src=".github/assets/param_linked-list_915cdca3.svg" alt="Linked List: 30" width="206" /></a>
-  <a href="#topic-dynamic-programming"><img src=".github/assets/param_dynamic-programming_915cdca3.svg" alt="Dynamic Programming: 21" width="206" /></a>
-  <a href="#topic-math-number-theory"><img src=".github/assets/param_math-number-theory_915cdca3.svg" alt="Math &amp; Number Theory: 19" width="206" /></a>
-  <a href="#topic-hashing"><img src=".github/assets/param_hashing_915cdca3.svg" alt="Hashing: 15" width="206" /></a>
-  <a href="#topic-sliding-window"><img src=".github/assets/param_sliding-window_915cdca3.svg" alt="Sliding Window: 11" width="206" /></a>
-  <a href="#topic-strings"><img src=".github/assets/param_strings_915cdca3.svg" alt="Strings: 11" width="206" /></a>
-  <a href="#topic-arrays"><img src=".github/assets/param_arrays_915cdca3.svg" alt="Arrays: 10" width="206" /></a>
-  <a href="#topic-two-pointers"><img src=".github/assets/param_two-pointers_915cdca3.svg" alt="Two Pointers: 10" width="206" /></a>
-  <a href="#topic-recursion-backtracking"><img src=".github/assets/param_recursion-backtracking_915cdca3.svg" alt="Recursion &amp; Backtracking: 9" width="206" /></a>
-  <a href="#topic-binary-search"><img src=".github/assets/param_binary-search_915cdca3.svg" alt="Binary Search: 8" width="206" /></a>
-  <a href="#topic-heap-priority-queue"><img src=".github/assets/param_heap-priority-queue_915cdca3.svg" alt="Heap / Priority Queue: 8" width="206" /></a>
-  <a href="#topic-prefix-sum"><img src=".github/assets/param_prefix-sum_915cdca3.svg" alt="Prefix Sum: 7" width="206" /></a>
-  <a href="#topic-stack-queue"><img src=".github/assets/param_stack-queue_915cdca3.svg" alt="Stack &amp; Queue: 7" width="206" /></a>
-  <a href="#topic-trees-graphs"><img src=".github/assets/param_trees-graphs_915cdca3.svg" alt="Trees &amp; Graphs: 6" width="206" /></a>
-  <a href="#topic-matrix-2d-arrays"><img src=".github/assets/param_matrix-2d-arrays_915cdca3.svg" alt="Matrix / 2D Arrays: 4" width="206" /></a>
-  <a href="#topic-sorting"><img src=".github/assets/param_sorting_915cdca3.svg" alt="Sorting: 4" width="206" /></a>
-  <a href="#topic-bit-manipulation"><img src=".github/assets/param_bit-manipulation_915cdca3.svg" alt="Bit Manipulation: 3" width="206" /></a>
-  <a href="#topic-fundamentals-design"><img src=".github/assets/param_fundamentals-design_915cdca3.svg" alt="Fundamentals &amp; Design: 2" width="206" /></a>
+  <a href="#topic-linked-list"><img src=".github/assets/param_linked-list_5bd881df.svg" alt="Linked List: 30" width="206" /></a>
+  <a href="#topic-dynamic-programming"><img src=".github/assets/param_dynamic-programming_5bd881df.svg" alt="Dynamic Programming: 21" width="206" /></a>
+  <a href="#topic-math-number-theory"><img src=".github/assets/param_math-number-theory_5bd881df.svg" alt="Math &amp; Number Theory: 19" width="206" /></a>
+  <a href="#topic-hashing"><img src=".github/assets/param_hashing_5bd881df.svg" alt="Hashing: 15" width="206" /></a>
+  <a href="#topic-sliding-window"><img src=".github/assets/param_sliding-window_5bd881df.svg" alt="Sliding Window: 11" width="206" /></a>
+  <a href="#topic-strings"><img src=".github/assets/param_strings_5bd881df.svg" alt="Strings: 11" width="206" /></a>
+  <a href="#topic-arrays"><img src=".github/assets/param_arrays_5bd881df.svg" alt="Arrays: 10" width="206" /></a>
+  <a href="#topic-two-pointers"><img src=".github/assets/param_two-pointers_5bd881df.svg" alt="Two Pointers: 10" width="206" /></a>
+  <a href="#topic-recursion-backtracking"><img src=".github/assets/param_recursion-backtracking_5bd881df.svg" alt="Recursion &amp; Backtracking: 9" width="206" /></a>
+  <a href="#topic-binary-search"><img src=".github/assets/param_binary-search_5bd881df.svg" alt="Binary Search: 8" width="206" /></a>
+  <a href="#topic-heap-priority-queue"><img src=".github/assets/param_heap-priority-queue_5bd881df.svg" alt="Heap / Priority Queue: 8" width="206" /></a>
+  <a href="#topic-prefix-sum"><img src=".github/assets/param_prefix-sum_5bd881df.svg" alt="Prefix Sum: 7" width="206" /></a>
+  <a href="#topic-stack-queue"><img src=".github/assets/param_stack-queue_5bd881df.svg" alt="Stack &amp; Queue: 7" width="206" /></a>
+  <a href="#topic-trees-graphs"><img src=".github/assets/param_trees-graphs_5bd881df.svg" alt="Trees &amp; Graphs: 6" width="206" /></a>
+  <a href="#topic-matrix-2d-arrays"><img src=".github/assets/param_matrix-2d-arrays_5bd881df.svg" alt="Matrix / 2D Arrays: 4" width="206" /></a>
+  <a href="#topic-sorting"><img src=".github/assets/param_sorting_5bd881df.svg" alt="Sorting: 4" width="206" /></a>
+  <a href="#topic-bit-manipulation"><img src=".github/assets/param_bit-manipulation_5bd881df.svg" alt="Bit Manipulation: 3" width="206" /></a>
+  <a href="#topic-fundamentals-design"><img src=".github/assets/param_fundamentals-design_5bd881df.svg" alt="Fundamentals &amp; Design: 2" width="206" /></a>
 </p>
 
 ---
@@ -48,12 +48,12 @@
 ## 📊 Visual Portfolio Analytics
 
 <p align="center">
-  <img src=".github/assets/chart_platforms_915cdca3.svg" alt="Platform Distribution Pie Chart" width="430" />
-  <img src=".github/assets/chart_difficulty_915cdca3.svg" alt="Difficulty Breakdown Pie Chart" width="430" />
+  <img src=".github/assets/chart_platforms_5bd881df.svg" alt="Platform Distribution Pie Chart" width="430" />
+  <img src=".github/assets/chart_difficulty_5bd881df.svg" alt="Difficulty Breakdown Pie Chart" width="430" />
 </p>
 <p align="center">
-  <img src=".github/assets/chart_languages_915cdca3.svg" alt="Language Distribution Pie Chart" width="430" />
-  <img src=".github/assets/chart_topics_915cdca3.svg" alt="Programming Parameters Pie Chart" width="430" />
+  <img src=".github/assets/chart_languages_5bd881df.svg" alt="Language Distribution Pie Chart" width="430" />
+  <img src=".github/assets/chart_topics_5bd881df.svg" alt="Programming Parameters Pie Chart" width="430" />
 </p>
 
 ---
@@ -278,7 +278,7 @@
 | 4 | **LeetCode** | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | 🟢 Easy | `Java` | [Code](leetcode/28-find-the-index-of-the-first-occurrence-in-a-string) |
 | 5 | **LeetCode** | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | 🟢 Easy | `C++` | [Code](leetcode/3884-first-matching-character-from-both-ends) |
 | 6 | **LeetCode** | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | 🟢 Easy | `Java` | [Code](leetcode/1768-merge-strings-alternately) |
-| 7 | **LeetCode** | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 Easy | `Java` | [Code](leetcode/283-move-zeroes) |
+| 7 | **LeetCode** | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 Easy | `Go, Java` | [Code](leetcode/283-move-zeroes) |
 | 8 | **LeetCode** | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 Medium | `Java` | [Code](leetcode/31-next-permutation) |
 | 9 | **LeetCode** | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡 Medium | `Java` | [Code](leetcode/633-sum-of-square-numbers) |
 | 10 | **LeetCode** | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | `Java` | [Code](leetcode/125-valid-palindrome) |
@@ -507,7 +507,7 @@
 | 73 | [Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | Strings | 🟡 Medium | `Java` | [Code](leetcode/3863-minimum-operations-to-sort-a-string) |
 | 74 | [Minimum Recolors to Get K Consecutive Black Blocks](https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/) | Sliding Window | 🟢 Easy | `Java` | [Code](leetcode/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | 75 | [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/3882-minimum-xor-path-in-a-grid) |
-| 76 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Two Pointers | 🟢 Easy | `Java` | [Code](leetcode/283-move-zeroes) |
+| 76 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Two Pointers | 🟢 Easy | `Go, Java` | [Code](leetcode/283-move-zeroes) |
 | 77 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/31-next-permutation) |
 | 78 | [Nim Game](https://leetcode.com/problems/nim-game/) | Math & Number Theory | 🟢 Easy | `Java` | [Code](leetcode/292-nim-game) |
 | 79 | [Number of Sets of K Non-Overlapping Line Segments](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/1725-number-of-sets-of-k-non-overlapping-line-segments) |
