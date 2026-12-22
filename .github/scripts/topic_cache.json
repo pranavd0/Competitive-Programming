@@ -1693,6 +1693,13 @@
         "Linked List",
         "two-pointer-algorithm"
       ]
+    },
+    "move-all-zeroes-to-end-of-array0751": {
+      "name": "Move All Zeroes to End",
+      "difficulty": "Easy",
+      "tags": [
+        "Arrays"
+      ]
     }
   }
 }
