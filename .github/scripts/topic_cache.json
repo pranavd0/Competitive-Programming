@@ -1737,6 +1737,16 @@
       "tags": [
         "Strings"
       ]
+    },
+    "maximize-number-of-1s0905": {
+      "name": "Max Consecutive 1's with K Flips",
+      "difficulty": "Medium",
+      "tags": [
+        "Arrays",
+        "Binary Search",
+        "sliding-window",
+        "two-pointer-algorithm"
+      ]
     }
   }
 }
