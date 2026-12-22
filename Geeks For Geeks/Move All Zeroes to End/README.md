@@ -7,7 +7,7 @@
 - Runtime: 0.74 s
 - Memory: N/A
 - Problem URL: https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1
-- Synced: 2026-12-22T08:01:19.645Z
+- Synced: 2026-12-22T08:01:20.949Z
 
 ## Problem Description
 
