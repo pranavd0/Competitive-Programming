@@ -1756,6 +1756,14 @@
         "sliding-window",
         "two-pointer-algorithm"
       ]
+    },
+    "decimal-to-binary-1587115620": {
+      "name": "Decimal to Binary",
+      "difficulty": "Easy",
+      "tags": [
+        "Practice-Problems",
+        "Bit Magic"
+      ]
     }
   }
 }
