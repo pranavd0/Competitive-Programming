@@ -1304,6 +1304,15 @@
         "Sliding Window",
         "Prefix Sum"
       ]
+    },
+    "convert-date-to-binary": {
+      "frontendId": "3280",
+      "title": "Convert Date to Binary",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "String"
+      ]
     }
   },
   "gfg": {
