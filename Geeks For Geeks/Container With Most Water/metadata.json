@@ -1,0 +1,19 @@
+{
+  "problemTitle": "Container With Most Water",
+  "problemUrl": "https://www.geeksforgeeks.org/problems/container-with-most-water0535/1",
+  "platform": "GeeksforGeeks",
+  "difficulty": "Medium",
+  "language": "Python 3",
+  "runtime": "0.1 s",
+  "memoryUsage": "N/A",
+  "tags": [
+    "Flipkart",
+    "Amazon",
+    "Google",
+    "Arrays",
+    "Mathematics",
+    "two-pointer-algorithm"
+  ],
+  "submissionId": "wkbyz5",
+  "submissionTimestamp": "2026-12-23T04:28:09.617Z"
+}
