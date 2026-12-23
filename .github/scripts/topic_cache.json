@@ -1325,6 +1325,16 @@
         "Sorting",
         "Counting"
       ]
+    },
+    "container-with-most-water": {
+      "frontendId": "11",
+      "title": "Container With Most Water",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Greedy"
+      ]
     }
   },
   "gfg": {
