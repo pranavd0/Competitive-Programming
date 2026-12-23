@@ -1823,6 +1823,13 @@
         "Strings",
         "Hash"
       ]
+    },
+    "run-length-encoding": {
+      "name": "Run Length Encoding",
+      "difficulty": "Easy",
+      "tags": [
+        "Strings"
+      ]
     }
   }
 }
