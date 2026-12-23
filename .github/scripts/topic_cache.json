@@ -1335,6 +1335,17 @@
         "Two Pointers",
         "Greedy"
       ]
+    },
+    "determine-if-two-strings-are-close": {
+      "frontendId": "1657",
+      "title": "Determine if Two Strings Are Close",
+      "difficulty": "Medium",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sorting",
+        "Counting"
+      ]
     }
   },
   "gfg": {
