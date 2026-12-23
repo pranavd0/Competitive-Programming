@@ -1806,6 +1806,14 @@
         "Mathematics",
         "two-pointer-algorithm"
       ]
+    },
+    "anagram-1587115620": {
+      "name": "Anagram",
+      "difficulty": "Easy",
+      "tags": [
+        "Strings",
+        "Hash"
+      ]
     }
   }
 }
