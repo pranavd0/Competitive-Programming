@@ -1786,6 +1786,15 @@
         "Practice-Problems",
         "Bit Magic"
       ]
+    },
+    "container-with-most-water0535": {
+      "name": "Container With Most Water",
+      "difficulty": "Medium",
+      "tags": [
+        "Arrays",
+        "Mathematics",
+        "two-pointer-algorithm"
+      ]
     }
   }
 }
