@@ -1355,6 +1355,17 @@
         "Two Pointers",
         "String"
       ]
+    },
+    "max-number-of-k-sum-pairs": {
+      "frontendId": "1679",
+      "title": "Max Number of K-Sum Pairs",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Sorting"
+      ]
     }
   },
   "gfg": {
