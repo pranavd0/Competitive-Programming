@@ -1,0 +1,16 @@
+{
+  "problemTitle": "Count Pairs with Sum",
+  "problemUrl": "https://www.geeksforgeeks.org/problems/count-pairs-with-given-sum--150253/1",
+  "platform": "GeeksforGeeks",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": "0.12 s",
+  "memoryUsage": "N/A",
+  "tags": [
+    "Arrays",
+    "Hash",
+    "two-pointer-algorithm"
+  ],
+  "submissionId": "nj0ky5",
+  "submissionTimestamp": "2026-12-24T03:34:23.760Z"
+}
