@@ -1366,6 +1366,16 @@
         "Two Pointers",
         "Sorting"
       ]
+    },
+    "maximum-twin-sum-of-a-linked-list": {
+      "frontendId": "2130",
+      "title": "Maximum Twin Sum of a Linked List",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List",
+        "Two Pointers",
+        "Stack"
+      ]
     }
   },
   "gfg": {
