@@ -1860,6 +1860,13 @@
         "Hash",
         "two-pointer-algorithm"
       ]
+    },
+    "modify-linked-list-1-0546": {
+      "name": "Modify Linked List",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List"
+      ]
     }
   }
 }
