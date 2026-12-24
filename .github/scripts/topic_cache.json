@@ -1841,6 +1841,15 @@
       "tags": [
         "Strings"
       ]
+    },
+    "count-pairs-with-given-sum--150253": {
+      "name": "Count Pairs with Sum",
+      "difficulty": "Medium",
+      "tags": [
+        "Arrays",
+        "Hash",
+        "two-pointer-algorithm"
+      ]
     }
   }
 }
