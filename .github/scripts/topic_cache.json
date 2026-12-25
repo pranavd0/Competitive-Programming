@@ -1386,6 +1386,16 @@
         "Binary Search Tree",
         "Binary Tree"
       ]
+    },
+    "delete-node-in-a-bst": {
+      "frontendId": "450",
+      "title": "Delete Node in a BST",
+      "difficulty": "Medium",
+      "tags": [
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ]
     }
   },
   "gfg": {
