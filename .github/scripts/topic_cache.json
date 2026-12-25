@@ -1376,6 +1376,16 @@
         "Two Pointers",
         "Stack"
       ]
+    },
+    "search-in-a-binary-search-tree": {
+      "frontendId": "700",
+      "title": "Search in a Binary Search Tree",
+      "difficulty": "Easy",
+      "tags": [
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ]
     }
   },
   "gfg": {
