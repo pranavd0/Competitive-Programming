@@ -2,7 +2,7 @@
 
 # ⚡ Competitive-Programming
 
-<img src=".github/assets/hero_total_75eceaf1.svg" alt="Total Questions Solved: 205" width="100%" />
+<img src=".github/assets/hero_total_76f1592c.svg" alt="Total Questions Solved: 206" width="100%" />
 
 </div>
 
@@ -11,9 +11,9 @@
 ## 🏆 Platform Highlights
 
 <p align="center">
-  <a href="#platform-leetcode"><img src=".github/assets/platform_leetcode_75eceaf1.svg" alt="LeetCode: 140" width="276" /></a>
-  <a href="#platform-geeksforgeeks"><img src=".github/assets/platform_gfg_75eceaf1.svg" alt="GeeksforGeeks: 64" width="276" /></a>
-  <a href="#platform-interviewbit"><img src=".github/assets/platform_interviewbit_75eceaf1.svg" alt="InterviewBit: 1" width="276" /></a>
+  <a href="#platform-leetcode"><img src=".github/assets/platform_leetcode_76f1592c.svg" alt="LeetCode: 141" width="276" /></a>
+  <a href="#platform-geeksforgeeks"><img src=".github/assets/platform_gfg_76f1592c.svg" alt="GeeksforGeeks: 64" width="276" /></a>
+  <a href="#platform-interviewbit"><img src=".github/assets/platform_interviewbit_76f1592c.svg" alt="InterviewBit: 1" width="276" /></a>
 </p>
 
 ---
@@ -23,25 +23,25 @@
 > Programs grouped by primary algorithmic paradigm & data structure. Click any card to inspect its solved problems.
 
 <p align="center">
-  <a href="#topic-linked-list"><img src=".github/assets/param_linked-list_75eceaf1.svg" alt="Linked List: 32" width="206" /></a>
-  <a href="#topic-dynamic-programming"><img src=".github/assets/param_dynamic-programming_75eceaf1.svg" alt="Dynamic Programming: 22" width="206" /></a>
-  <a href="#topic-math-number-theory"><img src=".github/assets/param_math-number-theory_75eceaf1.svg" alt="Math &amp; Number Theory: 19" width="206" /></a>
-  <a href="#topic-hashing"><img src=".github/assets/param_hashing_75eceaf1.svg" alt="Hashing: 17" width="206" /></a>
-  <a href="#topic-two-pointers"><img src=".github/assets/param_two-pointers_75eceaf1.svg" alt="Two Pointers: 17" width="206" /></a>
-  <a href="#topic-strings"><img src=".github/assets/param_strings_75eceaf1.svg" alt="Strings: 14" width="206" /></a>
-  <a href="#topic-sliding-window"><img src=".github/assets/param_sliding-window_75eceaf1.svg" alt="Sliding Window: 12" width="206" /></a>
-  <a href="#topic-arrays"><img src=".github/assets/param_arrays_75eceaf1.svg" alt="Arrays: 10" width="206" /></a>
-  <a href="#topic-recursion-backtracking"><img src=".github/assets/param_recursion-backtracking_75eceaf1.svg" alt="Recursion &amp; Backtracking: 9" width="206" /></a>
-  <a href="#topic-binary-search"><img src=".github/assets/param_binary-search_75eceaf1.svg" alt="Binary Search: 8" width="206" /></a>
-  <a href="#topic-heap-priority-queue"><img src=".github/assets/param_heap-priority-queue_75eceaf1.svg" alt="Heap / Priority Queue: 8" width="206" /></a>
-  <a href="#topic-trees-graphs"><img src=".github/assets/param_trees-graphs_75eceaf1.svg" alt="Trees &amp; Graphs: 8" width="206" /></a>
-  <a href="#topic-prefix-sum"><img src=".github/assets/param_prefix-sum_75eceaf1.svg" alt="Prefix Sum: 7" width="206" /></a>
-  <a href="#topic-stack-queue"><img src=".github/assets/param_stack-queue_75eceaf1.svg" alt="Stack &amp; Queue: 7" width="206" /></a>
-  <a href="#topic-bit-manipulation"><img src=".github/assets/param_bit-manipulation_75eceaf1.svg" alt="Bit Manipulation: 4" width="206" /></a>
-  <a href="#topic-matrix-2d-arrays"><img src=".github/assets/param_matrix-2d-arrays_75eceaf1.svg" alt="Matrix / 2D Arrays: 4" width="206" /></a>
-  <a href="#topic-sorting"><img src=".github/assets/param_sorting_75eceaf1.svg" alt="Sorting: 4" width="206" /></a>
-  <a href="#topic-fundamentals-design"><img src=".github/assets/param_fundamentals-design_75eceaf1.svg" alt="Fundamentals &amp; Design: 2" width="206" /></a>
-  <a href="#topic-greedy"><img src=".github/assets/param_greedy_75eceaf1.svg" alt="Greedy: 1" width="206" /></a>
+  <a href="#topic-linked-list"><img src=".github/assets/param_linked-list_76f1592c.svg" alt="Linked List: 32" width="206" /></a>
+  <a href="#topic-dynamic-programming"><img src=".github/assets/param_dynamic-programming_76f1592c.svg" alt="Dynamic Programming: 22" width="206" /></a>
+  <a href="#topic-math-number-theory"><img src=".github/assets/param_math-number-theory_76f1592c.svg" alt="Math &amp; Number Theory: 19" width="206" /></a>
+  <a href="#topic-hashing"><img src=".github/assets/param_hashing_76f1592c.svg" alt="Hashing: 17" width="206" /></a>
+  <a href="#topic-two-pointers"><img src=".github/assets/param_two-pointers_76f1592c.svg" alt="Two Pointers: 17" width="206" /></a>
+  <a href="#topic-strings"><img src=".github/assets/param_strings_76f1592c.svg" alt="Strings: 14" width="206" /></a>
+  <a href="#topic-sliding-window"><img src=".github/assets/param_sliding-window_76f1592c.svg" alt="Sliding Window: 12" width="206" /></a>
+  <a href="#topic-arrays"><img src=".github/assets/param_arrays_76f1592c.svg" alt="Arrays: 10" width="206" /></a>
+  <a href="#topic-heap-priority-queue"><img src=".github/assets/param_heap-priority-queue_76f1592c.svg" alt="Heap / Priority Queue: 9" width="206" /></a>
+  <a href="#topic-recursion-backtracking"><img src=".github/assets/param_recursion-backtracking_76f1592c.svg" alt="Recursion &amp; Backtracking: 9" width="206" /></a>
+  <a href="#topic-binary-search"><img src=".github/assets/param_binary-search_76f1592c.svg" alt="Binary Search: 8" width="206" /></a>
+  <a href="#topic-trees-graphs"><img src=".github/assets/param_trees-graphs_76f1592c.svg" alt="Trees &amp; Graphs: 8" width="206" /></a>
+  <a href="#topic-prefix-sum"><img src=".github/assets/param_prefix-sum_76f1592c.svg" alt="Prefix Sum: 7" width="206" /></a>
+  <a href="#topic-stack-queue"><img src=".github/assets/param_stack-queue_76f1592c.svg" alt="Stack &amp; Queue: 7" width="206" /></a>
+  <a href="#topic-bit-manipulation"><img src=".github/assets/param_bit-manipulation_76f1592c.svg" alt="Bit Manipulation: 4" width="206" /></a>
+  <a href="#topic-matrix-2d-arrays"><img src=".github/assets/param_matrix-2d-arrays_76f1592c.svg" alt="Matrix / 2D Arrays: 4" width="206" /></a>
+  <a href="#topic-sorting"><img src=".github/assets/param_sorting_76f1592c.svg" alt="Sorting: 4" width="206" /></a>
+  <a href="#topic-fundamentals-design"><img src=".github/assets/param_fundamentals-design_76f1592c.svg" alt="Fundamentals &amp; Design: 2" width="206" /></a>
+  <a href="#topic-greedy"><img src=".github/assets/param_greedy_76f1592c.svg" alt="Greedy: 1" width="206" /></a>
 </p>
 
 ---
@@ -49,12 +49,12 @@
 ## 📊 Visual Portfolio Analytics
 
 <p align="center">
-  <img src=".github/assets/chart_platforms_75eceaf1.svg" alt="Platform Distribution Pie Chart" width="430" />
-  <img src=".github/assets/chart_difficulty_75eceaf1.svg" alt="Difficulty Breakdown Pie Chart" width="430" />
+  <img src=".github/assets/chart_platforms_76f1592c.svg" alt="Platform Distribution Pie Chart" width="430" />
+  <img src=".github/assets/chart_difficulty_76f1592c.svg" alt="Difficulty Breakdown Pie Chart" width="430" />
 </p>
 <p align="center">
-  <img src=".github/assets/chart_languages_75eceaf1.svg" alt="Language Distribution Pie Chart" width="430" />
-  <img src=".github/assets/chart_topics_75eceaf1.svg" alt="Programming Parameters Pie Chart" width="430" />
+  <img src=".github/assets/chart_languages_76f1592c.svg" alt="Language Distribution Pie Chart" width="430" />
+  <img src=".github/assets/chart_topics_76f1592c.svg" alt="Programming Parameters Pie Chart" width="430" />
 </p>
 
 ---
@@ -302,6 +302,23 @@
 
 </details>
 
+<details id="topic-heap-priority-queue">
+<summary><b>Heap / Priority Queue</b> — <code>9</code> solved <sub>(Top-K elements, streams & min-heaps)</sub></summary>
+
+| # | Platform | Problem | Difficulty | Languages | Solution |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | **GeeksforGeeks** | [Heap Sort](https://www.geeksforgeeks.org/problems/heap-sort/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Heap%20Sort) |
+| 2 | **GeeksforGeeks** | [k Largest Elements](https://www.geeksforgeeks.org/problems/k-largest-elements4206/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/k%20Largest%20Elements) |
+| 3 | **GeeksforGeeks** | [Kth Largest in Stream](https://www.geeksforgeeks.org/problems/kth-largest-element-in-a-stream2220/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Kth%20Largest%20in%20Stream) |
+| 4 | **GeeksforGeeks** | [Min Cost to Connect Ropes](https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Min%20Cost%20to%20Connect%20Ropes) |
+| 5 | **LeetCode** | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | 🟡 Medium | `Java` | [Code](leetcode/215-kth-largest-element-in-an-array) |
+| 6 | **LeetCode** | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | 🟡 Medium | `C++` | [Code](leetcode/3947-maximum-number-of-items-from-sale-ii) |
+| 7 | **LeetCode** | [Maximum Subsequence Score](https://leetcode.com/problems/maximum-subsequence-score/) | 🟡 Medium | `Java` | [Code](leetcode/2542-maximum-subsequence-score) |
+| 8 | **LeetCode** | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡 Medium | `Java` | [Code](leetcode/912-sort-an-array) |
+| 9 | **LeetCode** | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 🟡 Medium | `Java` | [Code](leetcode/347-top-k-frequent-elements) |
+
+</details>
+
 <details id="topic-recursion-backtracking">
 <summary><b>Recursion & Backtracking</b> — <code>9</code> solved <sub>(Recursive calls & state search)</sub></summary>
 
@@ -332,22 +349,6 @@
 | 6 | **LeetCode** | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | 🟡 Medium | `Java` | [Code](leetcode/33-search-in-rotated-sorted-array) |
 | 7 | **LeetCode** | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | 🟡 Medium | `Java` | [Code](leetcode/540-single-element-in-a-sorted-array) |
 | 8 | **LeetCode** | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | 🟡 Medium | `C++` | [Code](leetcode/1201-ugly-number-iii) |
-
-</details>
-
-<details id="topic-heap-priority-queue">
-<summary><b>Heap / Priority Queue</b> — <code>8</code> solved <sub>(Top-K elements, streams & min-heaps)</sub></summary>
-
-| # | Platform | Problem | Difficulty | Languages | Solution |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | **GeeksforGeeks** | [Heap Sort](https://www.geeksforgeeks.org/problems/heap-sort/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Heap%20Sort) |
-| 2 | **GeeksforGeeks** | [k Largest Elements](https://www.geeksforgeeks.org/problems/k-largest-elements4206/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/k%20Largest%20Elements) |
-| 3 | **GeeksforGeeks** | [Kth Largest in Stream](https://www.geeksforgeeks.org/problems/kth-largest-element-in-a-stream2220/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Kth%20Largest%20in%20Stream) |
-| 4 | **GeeksforGeeks** | [Min Cost to Connect Ropes](https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Min%20Cost%20to%20Connect%20Ropes) |
-| 5 | **LeetCode** | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | 🟡 Medium | `Java` | [Code](leetcode/215-kth-largest-element-in-an-array) |
-| 6 | **LeetCode** | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | 🟡 Medium | `C++` | [Code](leetcode/3947-maximum-number-of-items-from-sale-ii) |
-| 7 | **LeetCode** | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡 Medium | `Java` | [Code](leetcode/912-sort-an-array) |
-| 8 | **LeetCode** | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 🟡 Medium | `Java` | [Code](leetcode/347-top-k-frequent-elements) |
 
 </details>
 
@@ -457,7 +458,7 @@
 ## 🌐 Problem Explorer by Platform
 
 <details id="platform-leetcode">
-<summary><b>LeetCode</b> — <code>140</code> solved (Easy: 57 · Medium: 78 · Hard: 5)</summary>
+<summary><b>LeetCode</b> — <code>141</code> solved (Easy: 57 · Medium: 79 · Hard: 5)</summary>
 
 | # | Problem | Parameter | Difficulty | Languages | Solution |
 | :---: | :--- | :--- | :---: | :---: | :--- |
@@ -532,75 +533,76 @@
 | 69 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/152-maximum-product-subarray) |
 | 70 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/53-maximum-subarray) |
 | 71 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Sliding Window | 🟢 Easy | `C++` | [Code](leetcode/3411-maximum-subarray-with-equal-products) |
-| 72 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | Linked List | 🟡 Medium | `Java` | [Code](leetcode/2130-maximum-twin-sum-of-a-linked-list) |
-| 73 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Binary Search | 🔴 Hard | `Java` | [Code](leetcode/4-median-of-two-sorted-arrays) |
-| 74 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Two Pointers | 🟢 Easy | `Java` | [Code](leetcode/1768-merge-strings-alternately) |
-| 75 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked List | 🟢 Easy | `C, Java` | [Code](leetcode/21-merge-two-sorted-lists) |
-| 76 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Linked List | 🟢 Easy | `Java` | [Code](leetcode/908-middle-of-the-linked-list) |
-| 77 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Greedy | 🟢 Easy | `Java` | [Code](leetcode/3545-minimum-deletions-for-at-most-k-distinct-characters) |
-| 78 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | Sliding Window | 🟢 Easy | `Java` | [Code](leetcode/1-minimum-difference-between-highest-and-lowest-of-k-scores) |
-| 79 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | Sliding Window | 🟢 Easy | `Java` | [Code](leetcode/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
-| 80 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Dynamic Programming | 🟡 Medium | `C` | [Code](leetcode/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
-| 81 | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) | Sliding Window | 🟡 Medium | `Java` | [Code](leetcode/1776-minimum-operations-to-reduce-x-to-zero) |
-| 82 | [Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | Strings | 🟡 Medium | `Java` | [Code](leetcode/3863-minimum-operations-to-sort-a-string) |
-| 83 | [Minimum Recolors to Get K Consecutive Black Blocks](https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/) | Sliding Window | 🟢 Easy | `Java` | [Code](leetcode/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
-| 84 | [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/3882-minimum-xor-path-in-a-grid) |
-| 85 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Two Pointers | 🟢 Easy | `Go, Java` | [Code](leetcode/283-move-zeroes) |
-| 86 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/31-next-permutation) |
-| 87 | [Nim Game](https://leetcode.com/problems/nim-game/) | Math & Number Theory | 🟢 Easy | `Java` | [Code](leetcode/292-nim-game) |
-| 88 | [Number of Sets of K Non-Overlapping Line Segments](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/1725-number-of-sets-of-k-non-overlapping-line-segments) |
-| 89 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Linked List | 🟡 Medium | `Java` | [Code](leetcode/328-odd-even-linked-list) |
-| 90 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/647-palindromic-substrings) |
-| 91 | [Plus One](https://leetcode.com/problems/plus-one/) | Math & Number Theory | 🟢 Easy | `C` | [Code](leetcode/66-plus-one) |
-| 92 | [Poor Pigs](https://leetcode.com/problems/poor-pigs/) | Dynamic Programming | 🔴 Hard | `Java` | [Code](leetcode/458-poor-pigs) |
-| 93 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Recursion & Backtracking | 🟡 Medium | `Java` | [Code](leetcode/50-powx-n) |
-| 94 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Prefix Sum | 🟡 Medium | `Java` | [Code](leetcode/238-product-of-array-except-self) |
-| 95 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Prefix Sum | 🟡 Medium | `C++` | [Code](leetcode/1352-product-of-the-last-k-numbers) |
-| 96 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Prefix Sum | 🟢 Easy | `Java` | [Code](leetcode/303-range-sum-query-immutable) |
-| 97 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Linked List | 🟢 Easy | `Java` | [Code](leetcode/83-remove-duplicates-from-sorted-list) |
-| 98 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Linked List | 🟢 Easy | `Java` | [Code](leetcode/203-remove-linked-list-elements) |
-| 99 | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | Linked List | 🟡 Medium | `Java` | [Code](leetcode/2487-remove-nodes-from-linked-list) |
-| 100 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Linked List | 🟡 Medium | `Java` | [Code](leetcode/19-remove-nth-node-from-end-of-list) |
-| 101 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Linked List | 🟡 Medium | `C` | [Code](leetcode/143-reorder-list) |
-| 102 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Strings | 🟢 Easy | `Java` | [Code](leetcode/1844-replace-all-digits-with-characters) |
-| 103 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Hashing | 🟡 Medium | `Java` | [Code](leetcode/2295-replace-elements-in-an-array) |
-| 104 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Stack & Queue | 🟡 Medium | `C++` | [Code](leetcode/3561-resulting-string-after-adjacent-removals) |
-| 105 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | Strings | 🟢 Easy | `Java` | [Code](leetcode/3811-reverse-degree-of-a-string) |
-| 106 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Math & Number Theory | 🟡 Medium | `Java, JavaScript` | [Code](leetcode/7-reverse-integer) |
-| 107 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Linked List | 🟢 Easy | `Java` | [Code](leetcode/206-reverse-linked-list) |
-| 108 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/151-reverse-words-in-a-string) |
-| 109 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Hashing | 🟢 Easy | `Java` | [Code](leetcode/13-roman-to-integer) |
-| 110 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Strings | 🟢 Easy | `Java` | [Code](leetcode/812-rotate-string) |
-| 111 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Prefix Sum | 🟢 Easy | `Java` | [Code](leetcode/1480-running-sum-of-1d-array) |
-| 112 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Trees & Graphs | 🟢 Easy | `C` | [Code](leetcode/700-search-in-a-binary-search-tree) |
-| 113 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Binary Search | 🟡 Medium | `Java` | [Code](leetcode/33-search-in-rotated-sorted-array) |
-| 114 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Matrix / 2D Arrays | 🟡 Medium | `Java` | [Code](leetcode/73-set-matrix-zeroes) |
-| 115 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Bit Manipulation | 🟢 Easy | `Java` | [Code](leetcode/645-set-mismatch) |
-| 116 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | Trees & Graphs | 🟡 Medium | `JavaScript` | [Code](leetcode/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
-| 117 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Stack & Queue | 🟡 Medium | `C++` | [Code](leetcode/71-simplify-path) |
-| 118 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Binary Search | 🟡 Medium | `Java` | [Code](leetcode/540-single-element-in-a-sorted-array) |
-| 119 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Sliding Window | 🔴 Hard | `Java` | [Code](leetcode/239-sliding-window-maximum) |
-| 120 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | Math & Number Theory | 🟢 Easy | `Java` | [Code](leetcode/3869-smallest-index-with-digit-sum-equal-to-index) |
-| 121 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Trees & Graphs | 🟡 Medium | `C++` | [Code](leetcode/1202-smallest-string-with-swaps) |
-| 122 | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](leetcode/912-sort-an-array) |
-| 123 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Matrix / 2D Arrays | 🟡 Medium | `Java` | [Code](leetcode/54-spiral-matrix) |
-| 124 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Math & Number Theory | 🟢 Easy | `C++` | [Code](leetcode/3360-stone-removal-game) |
-| 125 | [String Compression](https://leetcode.com/problems/string-compression/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/443-string-compression) |
-| 126 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Prefix Sum | 🟡 Medium | `Java` | [Code](leetcode/560-subarray-sum-equals-k) |
-| 127 | [Subsets](https://leetcode.com/problems/subsets/) | Recursion & Backtracking | 🟡 Medium | `Java` | [Code](leetcode/78-subsets) |
-| 128 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Math & Number Theory | 🟢 Easy | `Java` | [Code](leetcode/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
-| 129 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/633-sum-of-square-numbers) |
-| 130 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Linked List | 🟡 Medium | `C++, Java` | [Code](leetcode/24-swap-nodes-in-pairs) |
-| 131 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](leetcode/347-top-k-frequent-elements) |
-| 132 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Dynamic Programming | 🔴 Hard | `Java` | [Code](leetcode/42-trapping-rain-water) |
-| 133 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/3665-twisted-mirror-path-count) |
-| 134 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hashing | 🟢 Easy | `Java` | [Code](leetcode/1-two-sum) |
-| 135 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary Search | 🟡 Medium | `C++` | [Code](leetcode/1201-ugly-number-iii) |
-| 136 | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | Recursion & Backtracking | 🟢 Easy | `Java` | [Code](leetcode/3799-unique-3-digit-even-numbers) |
-| 137 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Hashing | 🟢 Easy | `Java` | [Code](leetcode/242-valid-anagram) |
-| 138 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Two Pointers | 🟢 Easy | `Java` | [Code](leetcode/125-valid-palindrome) |
-| 139 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack & Queue | 🟢 Easy | `Java` | [Code](leetcode/20-valid-parentheses) |
-| 140 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Strings | 🟡 Medium | `Java` | [Code](leetcode/6-zigzag-conversion) |
+| 72 | [Maximum Subsequence Score](https://leetcode.com/problems/maximum-subsequence-score/) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](leetcode/2542-maximum-subsequence-score) |
+| 73 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | Linked List | 🟡 Medium | `Java` | [Code](leetcode/2130-maximum-twin-sum-of-a-linked-list) |
+| 74 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Binary Search | 🔴 Hard | `Java` | [Code](leetcode/4-median-of-two-sorted-arrays) |
+| 75 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Two Pointers | 🟢 Easy | `Java` | [Code](leetcode/1768-merge-strings-alternately) |
+| 76 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked List | 🟢 Easy | `C, Java` | [Code](leetcode/21-merge-two-sorted-lists) |
+| 77 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Linked List | 🟢 Easy | `Java` | [Code](leetcode/908-middle-of-the-linked-list) |
+| 78 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Greedy | 🟢 Easy | `Java` | [Code](leetcode/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| 79 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | Sliding Window | 🟢 Easy | `Java` | [Code](leetcode/1-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| 80 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | Sliding Window | 🟢 Easy | `Java` | [Code](leetcode/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| 81 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Dynamic Programming | 🟡 Medium | `C` | [Code](leetcode/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| 82 | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) | Sliding Window | 🟡 Medium | `Java` | [Code](leetcode/1776-minimum-operations-to-reduce-x-to-zero) |
+| 83 | [Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | Strings | 🟡 Medium | `Java` | [Code](leetcode/3863-minimum-operations-to-sort-a-string) |
+| 84 | [Minimum Recolors to Get K Consecutive Black Blocks](https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/) | Sliding Window | 🟢 Easy | `Java` | [Code](leetcode/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| 85 | [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/3882-minimum-xor-path-in-a-grid) |
+| 86 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Two Pointers | 🟢 Easy | `Go, Java` | [Code](leetcode/283-move-zeroes) |
+| 87 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/31-next-permutation) |
+| 88 | [Nim Game](https://leetcode.com/problems/nim-game/) | Math & Number Theory | 🟢 Easy | `Java` | [Code](leetcode/292-nim-game) |
+| 89 | [Number of Sets of K Non-Overlapping Line Segments](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/1725-number-of-sets-of-k-non-overlapping-line-segments) |
+| 90 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Linked List | 🟡 Medium | `Java` | [Code](leetcode/328-odd-even-linked-list) |
+| 91 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/647-palindromic-substrings) |
+| 92 | [Plus One](https://leetcode.com/problems/plus-one/) | Math & Number Theory | 🟢 Easy | `C` | [Code](leetcode/66-plus-one) |
+| 93 | [Poor Pigs](https://leetcode.com/problems/poor-pigs/) | Dynamic Programming | 🔴 Hard | `Java` | [Code](leetcode/458-poor-pigs) |
+| 94 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Recursion & Backtracking | 🟡 Medium | `Java` | [Code](leetcode/50-powx-n) |
+| 95 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Prefix Sum | 🟡 Medium | `Java` | [Code](leetcode/238-product-of-array-except-self) |
+| 96 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Prefix Sum | 🟡 Medium | `C++` | [Code](leetcode/1352-product-of-the-last-k-numbers) |
+| 97 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Prefix Sum | 🟢 Easy | `Java` | [Code](leetcode/303-range-sum-query-immutable) |
+| 98 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Linked List | 🟢 Easy | `Java` | [Code](leetcode/83-remove-duplicates-from-sorted-list) |
+| 99 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Linked List | 🟢 Easy | `Java` | [Code](leetcode/203-remove-linked-list-elements) |
+| 100 | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | Linked List | 🟡 Medium | `Java` | [Code](leetcode/2487-remove-nodes-from-linked-list) |
+| 101 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Linked List | 🟡 Medium | `Java` | [Code](leetcode/19-remove-nth-node-from-end-of-list) |
+| 102 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Linked List | 🟡 Medium | `C` | [Code](leetcode/143-reorder-list) |
+| 103 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Strings | 🟢 Easy | `Java` | [Code](leetcode/1844-replace-all-digits-with-characters) |
+| 104 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Hashing | 🟡 Medium | `Java` | [Code](leetcode/2295-replace-elements-in-an-array) |
+| 105 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Stack & Queue | 🟡 Medium | `C++` | [Code](leetcode/3561-resulting-string-after-adjacent-removals) |
+| 106 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | Strings | 🟢 Easy | `Java` | [Code](leetcode/3811-reverse-degree-of-a-string) |
+| 107 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Math & Number Theory | 🟡 Medium | `Java, JavaScript` | [Code](leetcode/7-reverse-integer) |
+| 108 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Linked List | 🟢 Easy | `Java` | [Code](leetcode/206-reverse-linked-list) |
+| 109 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/151-reverse-words-in-a-string) |
+| 110 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Hashing | 🟢 Easy | `Java` | [Code](leetcode/13-roman-to-integer) |
+| 111 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Strings | 🟢 Easy | `Java` | [Code](leetcode/812-rotate-string) |
+| 112 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Prefix Sum | 🟢 Easy | `Java` | [Code](leetcode/1480-running-sum-of-1d-array) |
+| 113 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Trees & Graphs | 🟢 Easy | `C` | [Code](leetcode/700-search-in-a-binary-search-tree) |
+| 114 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Binary Search | 🟡 Medium | `Java` | [Code](leetcode/33-search-in-rotated-sorted-array) |
+| 115 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Matrix / 2D Arrays | 🟡 Medium | `Java` | [Code](leetcode/73-set-matrix-zeroes) |
+| 116 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Bit Manipulation | 🟢 Easy | `Java` | [Code](leetcode/645-set-mismatch) |
+| 117 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | Trees & Graphs | 🟡 Medium | `JavaScript` | [Code](leetcode/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| 118 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Stack & Queue | 🟡 Medium | `C++` | [Code](leetcode/71-simplify-path) |
+| 119 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Binary Search | 🟡 Medium | `Java` | [Code](leetcode/540-single-element-in-a-sorted-array) |
+| 120 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Sliding Window | 🔴 Hard | `Java` | [Code](leetcode/239-sliding-window-maximum) |
+| 121 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | Math & Number Theory | 🟢 Easy | `Java` | [Code](leetcode/3869-smallest-index-with-digit-sum-equal-to-index) |
+| 122 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Trees & Graphs | 🟡 Medium | `C++` | [Code](leetcode/1202-smallest-string-with-swaps) |
+| 123 | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](leetcode/912-sort-an-array) |
+| 124 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Matrix / 2D Arrays | 🟡 Medium | `Java` | [Code](leetcode/54-spiral-matrix) |
+| 125 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Math & Number Theory | 🟢 Easy | `C++` | [Code](leetcode/3360-stone-removal-game) |
+| 126 | [String Compression](https://leetcode.com/problems/string-compression/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/443-string-compression) |
+| 127 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Prefix Sum | 🟡 Medium | `Java` | [Code](leetcode/560-subarray-sum-equals-k) |
+| 128 | [Subsets](https://leetcode.com/problems/subsets/) | Recursion & Backtracking | 🟡 Medium | `Java` | [Code](leetcode/78-subsets) |
+| 129 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Math & Number Theory | 🟢 Easy | `Java` | [Code](leetcode/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| 130 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/633-sum-of-square-numbers) |
+| 131 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Linked List | 🟡 Medium | `C++, Java` | [Code](leetcode/24-swap-nodes-in-pairs) |
+| 132 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](leetcode/347-top-k-frequent-elements) |
+| 133 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Dynamic Programming | 🔴 Hard | `Java` | [Code](leetcode/42-trapping-rain-water) |
+| 134 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/3665-twisted-mirror-path-count) |
+| 135 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hashing | 🟢 Easy | `Java` | [Code](leetcode/1-two-sum) |
+| 136 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary Search | 🟡 Medium | `C++` | [Code](leetcode/1201-ugly-number-iii) |
+| 137 | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | Recursion & Backtracking | 🟢 Easy | `Java` | [Code](leetcode/3799-unique-3-digit-even-numbers) |
+| 138 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Hashing | 🟢 Easy | `Java` | [Code](leetcode/242-valid-anagram) |
+| 139 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Two Pointers | 🟢 Easy | `Java` | [Code](leetcode/125-valid-palindrome) |
+| 140 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack & Queue | 🟢 Easy | `Java` | [Code](leetcode/20-valid-parentheses) |
+| 141 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Strings | 🟡 Medium | `Java` | [Code](leetcode/6-zigzag-conversion) |
 
 </details>
 

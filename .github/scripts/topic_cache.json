@@ -1396,6 +1396,17 @@
         "Binary Search Tree",
         "Binary Tree"
       ]
+    },
+    "maximum-subsequence-score": {
+      "frontendId": "2542",
+      "title": "Maximum Subsequence Score",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Greedy",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ]
     }
   },
   "gfg": {
