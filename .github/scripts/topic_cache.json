@@ -1407,6 +1407,15 @@
         "Sorting",
         "Heap (Priority Queue)"
       ]
+    },
+    "can-place-flowers": {
+      "frontendId": "605",
+      "title": "Can Place Flowers",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Greedy"
+      ]
     }
   },
   "gfg": {
