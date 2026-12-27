@@ -1416,6 +1416,17 @@
         "Array",
         "Greedy"
       ]
+    },
+    "equal-row-and-column-pairs": {
+      "frontendId": "2352",
+      "title": "Equal Row and Column Pairs",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Matrix",
+        "Simulation"
+      ]
     }
   },
   "gfg": {
