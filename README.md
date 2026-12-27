@@ -2,7 +2,7 @@
 
 # ⚡ Competitive-Programming
 
-<img src=".github/assets/hero_total_1180f2fc.svg" alt="Total Questions Solved: 208" width="100%" />
+<img src=".github/assets/hero_total_6e7230bd.svg" alt="Total Questions Solved: 209" width="100%" />
 
 </div>
 
@@ -11,9 +11,9 @@
 ## 🏆 Platform Highlights
 
 <p align="center">
-  <a href="#platform-leetcode"><img src=".github/assets/platform_leetcode_1180f2fc.svg" alt="LeetCode: 143" width="276" /></a>
-  <a href="#platform-geeksforgeeks"><img src=".github/assets/platform_gfg_1180f2fc.svg" alt="GeeksforGeeks: 64" width="276" /></a>
-  <a href="#platform-interviewbit"><img src=".github/assets/platform_interviewbit_1180f2fc.svg" alt="InterviewBit: 1" width="276" /></a>
+  <a href="#platform-leetcode"><img src=".github/assets/platform_leetcode_6e7230bd.svg" alt="LeetCode: 144" width="276" /></a>
+  <a href="#platform-geeksforgeeks"><img src=".github/assets/platform_gfg_6e7230bd.svg" alt="GeeksforGeeks: 64" width="276" /></a>
+  <a href="#platform-interviewbit"><img src=".github/assets/platform_interviewbit_6e7230bd.svg" alt="InterviewBit: 1" width="276" /></a>
 </p>
 
 ---
@@ -23,25 +23,25 @@
 > Programs grouped by primary algorithmic paradigm & data structure. Click any card to inspect its solved problems.
 
 <p align="center">
-  <a href="#topic-linked-list"><img src=".github/assets/param_linked-list_1180f2fc.svg" alt="Linked List: 32" width="206" /></a>
-  <a href="#topic-dynamic-programming"><img src=".github/assets/param_dynamic-programming_1180f2fc.svg" alt="Dynamic Programming: 22" width="206" /></a>
-  <a href="#topic-math-number-theory"><img src=".github/assets/param_math-number-theory_1180f2fc.svg" alt="Math &amp; Number Theory: 19" width="206" /></a>
-  <a href="#topic-hashing"><img src=".github/assets/param_hashing_1180f2fc.svg" alt="Hashing: 17" width="206" /></a>
-  <a href="#topic-two-pointers"><img src=".github/assets/param_two-pointers_1180f2fc.svg" alt="Two Pointers: 17" width="206" /></a>
-  <a href="#topic-strings"><img src=".github/assets/param_strings_1180f2fc.svg" alt="Strings: 14" width="206" /></a>
-  <a href="#topic-sliding-window"><img src=".github/assets/param_sliding-window_1180f2fc.svg" alt="Sliding Window: 12" width="206" /></a>
-  <a href="#topic-arrays"><img src=".github/assets/param_arrays_1180f2fc.svg" alt="Arrays: 10" width="206" /></a>
-  <a href="#topic-heap-priority-queue"><img src=".github/assets/param_heap-priority-queue_1180f2fc.svg" alt="Heap / Priority Queue: 9" width="206" /></a>
-  <a href="#topic-recursion-backtracking"><img src=".github/assets/param_recursion-backtracking_1180f2fc.svg" alt="Recursion &amp; Backtracking: 9" width="206" /></a>
-  <a href="#topic-binary-search"><img src=".github/assets/param_binary-search_1180f2fc.svg" alt="Binary Search: 8" width="206" /></a>
-  <a href="#topic-trees-graphs"><img src=".github/assets/param_trees-graphs_1180f2fc.svg" alt="Trees &amp; Graphs: 8" width="206" /></a>
-  <a href="#topic-prefix-sum"><img src=".github/assets/param_prefix-sum_1180f2fc.svg" alt="Prefix Sum: 7" width="206" /></a>
-  <a href="#topic-stack-queue"><img src=".github/assets/param_stack-queue_1180f2fc.svg" alt="Stack &amp; Queue: 7" width="206" /></a>
-  <a href="#topic-matrix-2d-arrays"><img src=".github/assets/param_matrix-2d-arrays_1180f2fc.svg" alt="Matrix / 2D Arrays: 5" width="206" /></a>
-  <a href="#topic-bit-manipulation"><img src=".github/assets/param_bit-manipulation_1180f2fc.svg" alt="Bit Manipulation: 4" width="206" /></a>
-  <a href="#topic-sorting"><img src=".github/assets/param_sorting_1180f2fc.svg" alt="Sorting: 4" width="206" /></a>
-  <a href="#topic-fundamentals-design"><img src=".github/assets/param_fundamentals-design_1180f2fc.svg" alt="Fundamentals &amp; Design: 2" width="206" /></a>
-  <a href="#topic-greedy"><img src=".github/assets/param_greedy_1180f2fc.svg" alt="Greedy: 2" width="206" /></a>
+  <a href="#topic-linked-list"><img src=".github/assets/param_linked-list_6e7230bd.svg" alt="Linked List: 32" width="206" /></a>
+  <a href="#topic-dynamic-programming"><img src=".github/assets/param_dynamic-programming_6e7230bd.svg" alt="Dynamic Programming: 22" width="206" /></a>
+  <a href="#topic-math-number-theory"><img src=".github/assets/param_math-number-theory_6e7230bd.svg" alt="Math &amp; Number Theory: 19" width="206" /></a>
+  <a href="#topic-two-pointers"><img src=".github/assets/param_two-pointers_6e7230bd.svg" alt="Two Pointers: 18" width="206" /></a>
+  <a href="#topic-hashing"><img src=".github/assets/param_hashing_6e7230bd.svg" alt="Hashing: 17" width="206" /></a>
+  <a href="#topic-strings"><img src=".github/assets/param_strings_6e7230bd.svg" alt="Strings: 14" width="206" /></a>
+  <a href="#topic-sliding-window"><img src=".github/assets/param_sliding-window_6e7230bd.svg" alt="Sliding Window: 12" width="206" /></a>
+  <a href="#topic-arrays"><img src=".github/assets/param_arrays_6e7230bd.svg" alt="Arrays: 10" width="206" /></a>
+  <a href="#topic-heap-priority-queue"><img src=".github/assets/param_heap-priority-queue_6e7230bd.svg" alt="Heap / Priority Queue: 9" width="206" /></a>
+  <a href="#topic-recursion-backtracking"><img src=".github/assets/param_recursion-backtracking_6e7230bd.svg" alt="Recursion &amp; Backtracking: 9" width="206" /></a>
+  <a href="#topic-binary-search"><img src=".github/assets/param_binary-search_6e7230bd.svg" alt="Binary Search: 8" width="206" /></a>
+  <a href="#topic-trees-graphs"><img src=".github/assets/param_trees-graphs_6e7230bd.svg" alt="Trees &amp; Graphs: 8" width="206" /></a>
+  <a href="#topic-prefix-sum"><img src=".github/assets/param_prefix-sum_6e7230bd.svg" alt="Prefix Sum: 7" width="206" /></a>
+  <a href="#topic-stack-queue"><img src=".github/assets/param_stack-queue_6e7230bd.svg" alt="Stack &amp; Queue: 7" width="206" /></a>
+  <a href="#topic-matrix-2d-arrays"><img src=".github/assets/param_matrix-2d-arrays_6e7230bd.svg" alt="Matrix / 2D Arrays: 5" width="206" /></a>
+  <a href="#topic-bit-manipulation"><img src=".github/assets/param_bit-manipulation_6e7230bd.svg" alt="Bit Manipulation: 4" width="206" /></a>
+  <a href="#topic-sorting"><img src=".github/assets/param_sorting_6e7230bd.svg" alt="Sorting: 4" width="206" /></a>
+  <a href="#topic-fundamentals-design"><img src=".github/assets/param_fundamentals-design_6e7230bd.svg" alt="Fundamentals &amp; Design: 2" width="206" /></a>
+  <a href="#topic-greedy"><img src=".github/assets/param_greedy_6e7230bd.svg" alt="Greedy: 2" width="206" /></a>
 </p>
 
 ---
@@ -49,12 +49,12 @@
 ## 📊 Visual Portfolio Analytics
 
 <p align="center">
-  <img src=".github/assets/chart_platforms_1180f2fc.svg" alt="Platform Distribution Pie Chart" width="430" />
-  <img src=".github/assets/chart_difficulty_1180f2fc.svg" alt="Difficulty Breakdown Pie Chart" width="430" />
+  <img src=".github/assets/chart_platforms_6e7230bd.svg" alt="Platform Distribution Pie Chart" width="430" />
+  <img src=".github/assets/chart_difficulty_6e7230bd.svg" alt="Difficulty Breakdown Pie Chart" width="430" />
 </p>
 <p align="center">
-  <img src=".github/assets/chart_languages_1180f2fc.svg" alt="Language Distribution Pie Chart" width="430" />
-  <img src=".github/assets/chart_topics_1180f2fc.svg" alt="Programming Parameters Pie Chart" width="430" />
+  <img src=".github/assets/chart_languages_6e7230bd.svg" alt="Language Distribution Pie Chart" width="430" />
+  <img src=".github/assets/chart_topics_6e7230bd.svg" alt="Programming Parameters Pie Chart" width="430" />
 </p>
 
 ---
@@ -192,6 +192,32 @@
 
 </details>
 
+<details id="topic-two-pointers">
+<summary><b>Two Pointers</b> — <code>18</code> solved <sub>(Converging & fast-slow traversals)</sub></summary>
+
+| # | Platform | Problem | Difficulty | Languages | Solution |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | **GeeksforGeeks** | [Container With Most Water](https://www.geeksforgeeks.org/problems/container-with-most-water0535/1) | 🟡 Medium | `Python` | [Code](Geeks%20For%20Geeks/Container%20With%20Most%20Water) |
+| 2 | **GeeksforGeeks** | [Count Pairs with Sum](https://www.geeksforgeeks.org/problems/count-pairs-with-given-sum--150253/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Count%20Pairs%20with%20Sum) |
+| 3 | **GeeksforGeeks** | [Max Consecutive 1's with K Flips](https://www.geeksforgeeks.org/problems/maximize-number-of-1s0905/1) | 🟡 Medium | `C++` | [Code](Geeks%20For%20Geeks/Max%20Consecutive%201-s%20with%20K%20Flips) |
+| 4 | **LeetCode** | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | `Java` | [Code](leetcode/15-3sum) |
+| 5 | **LeetCode** | [Advantage Shuffle](https://leetcode.com/problems/advantage-shuffle/) | 🟡 Medium | `Java` | [Code](leetcode/901-advantage-shuffle) |
+| 6 | **LeetCode** | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium | `Go, Java` | [Code](leetcode/11-container-with-most-water) |
+| 7 | **LeetCode** | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | 🟢 Easy | `Java` | [Code](leetcode/1385-find-the-distance-value-between-two-arrays) |
+| 8 | **LeetCode** | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | 🟢 Easy | `Java` | [Code](leetcode/28-find-the-index-of-the-first-occurrence-in-a-string) |
+| 9 | **LeetCode** | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | 🟢 Easy | `C++` | [Code](leetcode/3884-first-matching-character-from-both-ends) |
+| 10 | **LeetCode** | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | 🟡 Medium | `Java` | [Code](leetcode/1679-max-number-of-k-sum-pairs) |
+| 11 | **LeetCode** | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | 🟢 Easy | `Java` | [Code](leetcode/1768-merge-strings-alternately) |
+| 12 | **LeetCode** | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 Easy | `Go, Java` | [Code](leetcode/283-move-zeroes) |
+| 13 | **LeetCode** | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 Medium | `Java` | [Code](leetcode/31-next-permutation) |
+| 14 | **LeetCode** | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 Medium | `Java` | [Code](leetcode/151-reverse-words-in-a-string) |
+| 15 | **LeetCode** | [String Compression](https://leetcode.com/problems/string-compression/) | 🟡 Medium | `Java` | [Code](leetcode/443-string-compression) |
+| 16 | **LeetCode** | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡 Medium | `Java` | [Code](leetcode/633-sum-of-square-numbers) |
+| 17 | **LeetCode** | [Total Cost to Hire K Workers](https://leetcode.com/problems/total-cost-to-hire-k-workers/) | 🟡 Medium | `Java` | [Code](leetcode/2462-total-cost-to-hire-k-workers) |
+| 18 | **LeetCode** | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | `Java` | [Code](leetcode/125-valid-palindrome) |
+
+</details>
+
 <details id="topic-hashing">
 <summary><b>Hashing</b> — <code>17</code> solved <sub>(Frequency maps, lookups & deduplication)</sub></summary>
 
@@ -214,31 +240,6 @@
 | 15 | **LeetCode** | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | 🟢 Easy | `Java` | [Code](leetcode/13-roman-to-integer) |
 | 16 | **LeetCode** | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | `Java` | [Code](leetcode/1-two-sum) |
 | 17 | **LeetCode** | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | `Java` | [Code](leetcode/242-valid-anagram) |
-
-</details>
-
-<details id="topic-two-pointers">
-<summary><b>Two Pointers</b> — <code>17</code> solved <sub>(Converging & fast-slow traversals)</sub></summary>
-
-| # | Platform | Problem | Difficulty | Languages | Solution |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | **GeeksforGeeks** | [Container With Most Water](https://www.geeksforgeeks.org/problems/container-with-most-water0535/1) | 🟡 Medium | `Python` | [Code](Geeks%20For%20Geeks/Container%20With%20Most%20Water) |
-| 2 | **GeeksforGeeks** | [Count Pairs with Sum](https://www.geeksforgeeks.org/problems/count-pairs-with-given-sum--150253/1) | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Count%20Pairs%20with%20Sum) |
-| 3 | **GeeksforGeeks** | [Max Consecutive 1's with K Flips](https://www.geeksforgeeks.org/problems/maximize-number-of-1s0905/1) | 🟡 Medium | `C++` | [Code](Geeks%20For%20Geeks/Max%20Consecutive%201-s%20with%20K%20Flips) |
-| 4 | **LeetCode** | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | `Java` | [Code](leetcode/15-3sum) |
-| 5 | **LeetCode** | [Advantage Shuffle](https://leetcode.com/problems/advantage-shuffle/) | 🟡 Medium | `Java` | [Code](leetcode/901-advantage-shuffle) |
-| 6 | **LeetCode** | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium | `Go, Java` | [Code](leetcode/11-container-with-most-water) |
-| 7 | **LeetCode** | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | 🟢 Easy | `Java` | [Code](leetcode/1385-find-the-distance-value-between-two-arrays) |
-| 8 | **LeetCode** | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | 🟢 Easy | `Java` | [Code](leetcode/28-find-the-index-of-the-first-occurrence-in-a-string) |
-| 9 | **LeetCode** | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | 🟢 Easy | `C++` | [Code](leetcode/3884-first-matching-character-from-both-ends) |
-| 10 | **LeetCode** | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | 🟡 Medium | `Java` | [Code](leetcode/1679-max-number-of-k-sum-pairs) |
-| 11 | **LeetCode** | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | 🟢 Easy | `Java` | [Code](leetcode/1768-merge-strings-alternately) |
-| 12 | **LeetCode** | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 Easy | `Go, Java` | [Code](leetcode/283-move-zeroes) |
-| 13 | **LeetCode** | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 Medium | `Java` | [Code](leetcode/31-next-permutation) |
-| 14 | **LeetCode** | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 Medium | `Java` | [Code](leetcode/151-reverse-words-in-a-string) |
-| 15 | **LeetCode** | [String Compression](https://leetcode.com/problems/string-compression/) | 🟡 Medium | `Java` | [Code](leetcode/443-string-compression) |
-| 16 | **LeetCode** | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡 Medium | `Java` | [Code](leetcode/633-sum-of-square-numbers) |
-| 17 | **LeetCode** | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | `Java` | [Code](leetcode/125-valid-palindrome) |
 
 </details>
 
@@ -460,7 +461,7 @@
 ## 🌐 Problem Explorer by Platform
 
 <details id="platform-leetcode">
-<summary><b>LeetCode</b> — <code>143</code> solved (Easy: 58 · Medium: 80 · Hard: 5)</summary>
+<summary><b>LeetCode</b> — <code>144</code> solved (Easy: 58 · Medium: 81 · Hard: 5)</summary>
 
 | # | Problem | Parameter | Difficulty | Languages | Solution |
 | :---: | :--- | :--- | :---: | :---: | :--- |
@@ -598,15 +599,16 @@
 | 132 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/633-sum-of-square-numbers) |
 | 133 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Linked List | 🟡 Medium | `C++, Java` | [Code](leetcode/24-swap-nodes-in-pairs) |
 | 134 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Heap / Priority Queue | 🟡 Medium | `Java` | [Code](leetcode/347-top-k-frequent-elements) |
-| 135 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Dynamic Programming | 🔴 Hard | `Java` | [Code](leetcode/42-trapping-rain-water) |
-| 136 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/3665-twisted-mirror-path-count) |
-| 137 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hashing | 🟢 Easy | `Java` | [Code](leetcode/1-two-sum) |
-| 138 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary Search | 🟡 Medium | `C++` | [Code](leetcode/1201-ugly-number-iii) |
-| 139 | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | Recursion & Backtracking | 🟢 Easy | `Java` | [Code](leetcode/3799-unique-3-digit-even-numbers) |
-| 140 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Hashing | 🟢 Easy | `Java` | [Code](leetcode/242-valid-anagram) |
-| 141 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Two Pointers | 🟢 Easy | `Java` | [Code](leetcode/125-valid-palindrome) |
-| 142 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack & Queue | 🟢 Easy | `Java` | [Code](leetcode/20-valid-parentheses) |
-| 143 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Strings | 🟡 Medium | `Java` | [Code](leetcode/6-zigzag-conversion) |
+| 135 | [Total Cost to Hire K Workers](https://leetcode.com/problems/total-cost-to-hire-k-workers/) | Two Pointers | 🟡 Medium | `Java` | [Code](leetcode/2462-total-cost-to-hire-k-workers) |
+| 136 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Dynamic Programming | 🔴 Hard | `Java` | [Code](leetcode/42-trapping-rain-water) |
+| 137 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | Dynamic Programming | 🟡 Medium | `Java` | [Code](leetcode/3665-twisted-mirror-path-count) |
+| 138 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hashing | 🟢 Easy | `Java` | [Code](leetcode/1-two-sum) |
+| 139 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary Search | 🟡 Medium | `C++` | [Code](leetcode/1201-ugly-number-iii) |
+| 140 | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | Recursion & Backtracking | 🟢 Easy | `Java` | [Code](leetcode/3799-unique-3-digit-even-numbers) |
+| 141 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Hashing | 🟢 Easy | `Java` | [Code](leetcode/242-valid-anagram) |
+| 142 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Two Pointers | 🟢 Easy | `Java` | [Code](leetcode/125-valid-palindrome) |
+| 143 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack & Queue | 🟢 Easy | `Java` | [Code](leetcode/20-valid-parentheses) |
+| 144 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Strings | 🟡 Medium | `Java` | [Code](leetcode/6-zigzag-conversion) |
 
 </details>
 
