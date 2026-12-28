@@ -1438,6 +1438,15 @@
         "Heap (Priority Queue)",
         "Simulation"
       ]
+    },
+    "reverse-vowels-of-a-string": {
+      "frontendId": "345",
+      "title": "Reverse Vowels of a String",
+      "difficulty": "Easy",
+      "tags": [
+        "Two Pointers",
+        "String"
+      ]
     }
   },
   "gfg": {
