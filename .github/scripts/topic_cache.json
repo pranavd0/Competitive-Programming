@@ -1465,6 +1465,15 @@
         "Array",
         "Hash Table"
       ]
+    },
+    "unique-number-of-occurrences": {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table"
+      ]
     }
   },
   "gfg": {
