@@ -1456,6 +1456,15 @@
         "Array",
         "Bit Manipulation"
       ]
+    },
+    "find-the-difference-of-two-arrays": {
+      "frontendId": "2215",
+      "title": "Find the Difference of Two Arrays",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table"
+      ]
     }
   },
   "gfg": {
