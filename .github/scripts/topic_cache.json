@@ -1474,6 +1474,15 @@
         "Array",
         "Hash Table"
       ]
+    },
+    "guess-number-higher-or-lower": {
+      "frontendId": "374",
+      "title": "Guess Number Higher or Lower",
+      "difficulty": "Easy",
+      "tags": [
+        "Binary Search",
+        "Interactive"
+      ]
     }
   },
   "gfg": {
