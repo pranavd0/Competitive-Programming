@@ -1,21 +1,29 @@
 public class Solution extends GuessGame {
     public int guessNumber(int n) {
-        int low = 1;
-        int high = n;
+        int l = 1;
+        int r = n;
 
-        while (low <= high) {
-            int mid = low + (high - low) / 2;
+        int iAns = -1;
 
-            int result = guess(mid);
+        while(l<=r)
+        {
+            int mid = l + (r - l) / 2;
 
-            if (result == 0)
-                return mid;
-            else if (result < 0)
-                high = mid - 1;
+            if(guess(mid)>0)
+            {
+                l = mid+1;
+            }
+            else if(guess(mid)<0)
+            {
+                r = mid-1;
+            }
             else
-                low = mid + 1;
+            {
+                iAns = mid;
+                break;
+            }
         }
 
-        return -1;
+        return iAns;
     }
 }
