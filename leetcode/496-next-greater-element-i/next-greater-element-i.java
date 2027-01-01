@@ -23,7 +23,9 @@ class Solution {
                 stack.poll();
             }
 
-            stack.push(nums2[i]);
+            if (map.containsKey(nums2[i])) {
+                stack.push(nums2[i]);
+            }
         }
 
         return ans;
