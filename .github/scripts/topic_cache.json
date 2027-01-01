@@ -1545,6 +1545,16 @@
         "Greedy",
         "Queue"
       ]
+    },
+    "increasing-triplet-subsequence": {
+      "frontendId": "334",
+      "title": "Increasing Triplet Subsequence",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Greedy",
+        "Longest Increasing Subsequence"
+      ]
     }
   },
   "gfg": {
