@@ -1535,6 +1535,16 @@
         "Stack",
         "Simulation"
       ]
+    },
+    "dota2-senate": {
+      "frontendId": "649",
+      "title": "Dota2 Senate",
+      "difficulty": "Medium",
+      "tags": [
+        "String",
+        "Greedy",
+        "Queue"
+      ]
     }
   },
   "gfg": {
