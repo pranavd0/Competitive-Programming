@@ -1483,6 +1483,17 @@
         "Binary Search",
         "Interactive"
       ]
+    },
+    "next-greater-element-i": {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Stack",
+        "Monotonic Stack"
+      ]
     }
   },
   "gfg": {
