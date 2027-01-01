@@ -1515,6 +1515,16 @@
         "Monotonic Stack",
         "Data Stream"
       ]
+    },
+    "next-greater-element-ii": {
+      "frontendId": "503",
+      "title": "Next Greater Element II",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Stack",
+        "Monotonic Stack"
+      ]
     }
   },
   "gfg": {
