@@ -1525,6 +1525,16 @@
         "Stack",
         "Monotonic Stack"
       ]
+    },
+    "removing-stars-from-a-string": {
+      "frontendId": "2390",
+      "title": "Removing Stars From a String",
+      "difficulty": "Medium",
+      "tags": [
+        "String",
+        "Stack",
+        "Simulation"
+      ]
     }
   },
   "gfg": {
