@@ -1504,6 +1504,17 @@
         "Stack",
         "Monotonic Stack"
       ]
+    },
+    "online-stock-span": {
+      "frontendId": "901",
+      "title": "Online Stock Span",
+      "difficulty": "Medium",
+      "tags": [
+        "Stack",
+        "Design",
+        "Monotonic Stack",
+        "Data Stream"
+      ]
     }
   },
   "gfg": {
