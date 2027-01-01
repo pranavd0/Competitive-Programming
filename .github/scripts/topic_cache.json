@@ -1494,6 +1494,16 @@
         "Stack",
         "Monotonic Stack"
       ]
+    },
+    "final-prices-with-a-special-discount-in-a-shop": {
+      "frontendId": "1475",
+      "title": "Final Prices With a Special Discount in a Shop",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Stack",
+        "Monotonic Stack"
+      ]
     }
   },
   "gfg": {
