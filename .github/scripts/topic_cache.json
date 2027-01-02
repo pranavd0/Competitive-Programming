@@ -1555,6 +1555,15 @@
         "Greedy",
         "Longest Increasing Subsequence"
       ]
+    },
+    "second-largest-digit-in-a-string": {
+      "frontendId": "1796",
+      "title": "Second Largest Digit in a String",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String"
+      ]
     }
   },
   "gfg": {
