@@ -1564,6 +1564,16 @@
         "Hash Table",
         "String"
       ]
+    },
+    "asteroid-collision": {
+      "frontendId": "735",
+      "title": "Asteroid Collision",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Stack",
+        "Simulation"
+      ]
     }
   },
   "gfg": {
